@@ -265,11 +265,25 @@
     .series span{color:var(--faint);font-size:.9rem}
 
     /* ===== Parcerias / contato / rodapé ===== */
-    .partners-panel{border:1px dashed rgba(182,108,255,.45);border-radius:28px;padding:34px;background:linear-gradient(150deg,rgba(139,61,255,.10),rgba(139,61,255,.03));backdrop-filter:blur(10px);display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center}
+    .partners-panel{border:1px dashed rgba(182,108,255,.45);border-radius:28px;padding:34px;background:linear-gradient(150deg,rgba(139,61,255,.10),rgba(139,61,255,.03));backdrop-filter:blur(10px);display:grid;grid-template-columns:1fr;gap:30px;align-items:start}
     .partners-panel h2{font-size:clamp(2rem,4vw,3.1rem);margin-top:14px}
     .partners-panel p{color:var(--muted);max-width:650px}
     .partner-slots{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
     .partner-slots span{border:1px solid rgba(182,108,255,.24);color:var(--faint);border-radius:999px;padding:8px 11px;font-size:.82rem}
+    .partner-form{display:grid;grid-template-columns:1fr 1fr;gap:14px;width:100%}
+    .partner-form .field{display:grid;gap:7px}
+    .partner-form .field.full{grid-column:1/-1}
+    .partner-form label{font-size:.78rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--lav)}
+    .partner-form input,.partner-form select,.partner-form textarea{width:100%;box-sizing:border-box;background:rgba(14,10,31,.55);border:1px solid rgba(182,108,255,.32);border-radius:14px;padding:13px 15px;color:var(--text);font:inherit;font-size:.95rem;backdrop-filter:blur(8px);transition:border-color .25s ease,box-shadow .25s ease}
+    .partner-form select option{background:var(--panel);color:var(--text)}
+    .partner-form textarea{resize:vertical;min-height:110px}
+    .partner-form input:focus,.partner-form select:focus,.partner-form textarea:focus{outline:none;border-color:rgba(182,108,255,.75);box-shadow:0 0 0 3px rgba(139,61,255,.22),0 0 22px rgba(139,61,255,.20)}
+    .partner-form .btn{justify-self:start;cursor:pointer;font:inherit}
+    .partner-mail-note{grid-column:1/-1;color:var(--faint);font-size:.88rem;margin:0}
+    .partner-mail-note a{color:var(--lav)}
+    .partner-thanks{grid-column:1/-1;border:1px solid rgba(126,226,184,.45);background:rgba(126,226,184,.08);border-radius:16px;padding:16px 18px;color:var(--text)}
+    .partner-thanks b{color:var(--success)}
+    @media(max-width:760px){.partner-form{grid-template-columns:1fr}}
     .contact{padding-bottom:0}
     .contact-panel{border-radius:30px;padding:38px;background:linear-gradient(135deg,rgba(139,61,255,.34),rgba(26,17,54,.92) 48%);backdrop-filter:blur(14px);border:1px solid var(--line-strong);display:grid;grid-template-columns:1.15fr .85fr;gap:36px;box-shadow:var(--shadow),0 0 60px rgba(139,61,255,.16);position:relative;overflow:hidden}
     .contact-panel h2{font-size:clamp(2.1rem,4.5vw,3.4rem);margin-top:14px}
@@ -1071,7 +1085,53 @@
               <span>Projetos educacionais</span>
             </div>
           </div>
-          <a class="btn btn-light" href="mailto:datalumedecision@outlook.com?subject=Parceria%20com%20a%20Datalume%20Decision">Propor uma parceria</a>
+          <div class="partner-thanks" id="parceria-obrigado" hidden>
+            <b>Recebido!</b> Sua proposta foi enviada para a equipe Datalume. Obrigado pelo contato — responderemos em breve.
+          </div>
+          <form class="partner-form" action="https://formsubmit.co/datalumedecision@outlook.com" method="POST">
+            <input type="hidden" name="_subject" value="Nova proposta de parceria — site Datalume">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_captcha" value="true">
+            <input type="hidden" name="_next" value="https://charlesdanielll.github.io/datalumedecision/?parceria=enviada#parcerias">
+            <div class="field">
+              <label for="parceria-nome">Nome</label>
+              <input id="parceria-nome" name="Nome" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="parceria-empresa">Empresa</label>
+              <input id="parceria-empresa" name="Empresa" type="text" autocomplete="organization">
+            </div>
+            <div class="field">
+              <label for="parceria-email">E-mail</label>
+              <input id="parceria-email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="parceria-tipo">Tipo de parceria</label>
+              <select id="parceria-tipo" name="Tipo de parceria" required>
+                <option value="" selected disabled>Selecione…</option>
+                <option>Collab de conteúdo</option>
+                <option>Parceria comercial</option>
+                <option>Divulgação/patrocínio</option>
+                <option>Outro</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label for="parceria-mensagem">Mensagem</label>
+              <textarea id="parceria-mensagem" name="Mensagem" required placeholder="Conte sua ideia de parceria: objetivo, formato e prazos."></textarea>
+            </div>
+            <button class="btn btn-coral" type="submit">Enviar proposta de parceria</button>
+            <p class="partner-mail-note">Prefere e-mail? Escreva para <a href="mailto:datalumedecision@outlook.com">datalumedecision@outlook.com</a></p>
+          </form>
+          <script>
+            (function(){
+              try {
+                if (new URLSearchParams(window.location.search).get('parceria') === 'enviada') {
+                  var box = document.getElementById('parceria-obrigado');
+                  if (box) { box.hidden = false; box.scrollIntoView({block:'center'}); }
+                }
+              } catch (e) {}
+            })();
+          </script>
         </div>
       </div>
     </section>
