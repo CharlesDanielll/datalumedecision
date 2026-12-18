@@ -396,9 +396,8 @@
     .float-panel{position:absolute;z-index:3;background:linear-gradient(155deg,rgba(58,32,120,.82),rgba(17,10,39,.92));backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line-strong);border-radius:18px;box-shadow:0 22px 50px rgba(0,0,0,.45),0 0 34px rgba(139,61,255,.30);padding:14px 16px;animation:float-y 7s ease-in-out infinite alternate}
     .float-panel small{display:block;color:var(--lav);font-size:.66rem;font-weight:850;letter-spacing:.13em;text-transform:uppercase}
     .demo-tag{display:block;color:var(--faint);font-size:.66rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;margin-top:5px}
-    .fp-kpi{top:-32px;left:-40px;min-width:192px}
-    .fp-kpi b{display:block;font-family:var(--display);font-size:1.75rem;font-weight:900;line-height:1.1;margin-top:5px}
-    .fp-kpi .spark{display:block;margin-top:7px}
+    .dash-meta-card .pedidos-main b{display:block;font-family:var(--display);font-size:1.75rem;font-weight:900;line-height:1.1;margin-top:5px}
+    .dash-meta-card .spark{display:block;margin-top:7px}
     .fp-donut{right:-36px;top:36%;display:flex;align-items:center;gap:12px;animation-delay:1.2s}
     .fd-ring{position:relative;width:64px;height:64px;flex:none}
     .fd-ring svg{transform:rotate(-90deg);display:block}
@@ -493,12 +492,11 @@
     .soon-visual .spark-wrap{margin-top:16px;border-top:1px solid rgba(182,108,255,.16);padding-top:14px}
 
     @media(max-width:1080px){
-      .fp-kpi{left:-8px}.fp-donut{right:-8px}.fp-alert{left:-4px}
+      .fp-donut{right:-8px}.fp-alert{left:-4px}
       .soon-card{grid-template-columns:1fr}
     }
     @media(max-width:760px){
-      .fp-kpi{top:-24px;left:0;min-width:160px;padding:11px 13px}
-      .fp-kpi b{font-size:1.35rem}
+      .dash-meta-card .pedidos-main b{font-size:1.35rem}
       .fp-donut{display:none}
       .fp-alert{left:0;bottom:-20px;font-size:.76rem;padding:11px 13px}
       .holo-rings,.stream.s3,.stream.s5{display:none}
@@ -576,12 +574,6 @@
 
         <div class="dashboard-shell reveal in d1" aria-label="Representação visual de um painel de gestão">
           <div class="holo-rings" aria-hidden="true"></div>
-          <div class="float-panel fp-kpi" aria-hidden="true">
-            <small>Pedidos no mês</small>
-            <b class="count" data-count="1284">1.284</b>
-            <svg class="spark" viewBox="0 0 108 30" width="108" height="30"><polyline class="spark-path" pathLength="100" points="0,24 18,18 36,20 54,12 72,14 90,7 108,9"/></svg>
-            <span class="demo-tag">Painel ilustrativo</span>
-          </div>
           <div class="float-panel fp-alert" aria-hidden="true"><i></i>Desvio acima da meta detectado<span class="demo-tag" style="margin:0">Ilustrativo</span></div>
           <div class="dashboard">
             <div class="dash-top">
@@ -640,6 +632,14 @@
               </div>
             </div>
             <div class="dash-meta-row">
+              <div class="dash-meta-card">
+                <div class="pedidos-main">
+                  <small>Pedidos no mês</small>
+                  <b class="count" data-count="1284">1.284</b>
+                  <svg class="spark" viewBox="0 0 108 30" width="108" height="30"><polyline class="spark-path" pathLength="100" points="0,24 18,18 36,20 54,12 72,14 90,7 108,9"/></svg>
+                  <span class="demo-tag">Painel ilustrativo</span>
+                </div>
+              </div>
               <div class="dash-meta-card">
                 <div class="fd-ring">
                   <svg viewBox="0 0 64 64" width="72" height="72">
