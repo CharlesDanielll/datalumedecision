@@ -162,6 +162,14 @@
     .ring-label{color:var(--faint);font-size:.8rem;text-align:center;line-height:1.4}
     .dash-foot{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
     .dash-foot span{font-size:.78rem;color:var(--lav);border:1px solid rgba(182,108,255,.26);padding:7px 10px;border-radius:999px;background:rgba(139,61,255,.09)}
+    .dash-meta-row{display:grid;grid-template-columns:1fr;gap:12px;margin-top:12px}
+    .dash-meta-card{display:flex;align-items:center;gap:14px;background:rgba(14,10,31,.55);border:1px solid rgba(182,108,255,.20);border-radius:17px;padding:16px 17px}
+    .dash-meta-card .fd-ring{width:72px;height:72px}
+    .dash-meta-card .fd-ring b{font-size:1.02rem}
+    .dash-meta-card small{display:block;color:var(--lav);font-size:.7rem;font-weight:850;letter-spacing:.13em;text-transform:uppercase}
+    .dash-meta-card .meta-txt{display:block;color:var(--faint);font-size:.82rem;line-height:1.4;margin-top:4px}
+    .arc-oee{animation:arc-oee 5s ease-in-out infinite alternate}
+    @keyframes arc-oee{from{stroke-dashoffset:43}to{stroke-dashoffset:30}}
 
     /* ===== Seções ===== */
     section{padding:88px 0;position:relative}
@@ -466,8 +474,8 @@
     .live-strip span{color:var(--faint);font-size:.82rem;display:block;line-height:1.35}
 
     /* ===== Seção Em breve — Aulas gravadas por área ===== */
-    .soon-card{position:relative;border:1px solid rgba(255,112,67,.5);border-radius:28px;padding:38px;background:linear-gradient(150deg,rgba(88,38,180,.52),rgba(17,10,39,.92));backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 26px 60px rgba(0,0,0,.35),0 0 54px rgba(139,61,255,.22);display:grid;grid-template-columns:1.12fr .88fr;gap:36px;overflow:hidden}
-    .soon-card::before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(217,200,255,.10) 48%,transparent 62%);background-size:250% 100%;animation:scan 8s ease-in-out infinite;pointer-events:none}
+    .soon-card{position:relative;border:1px solid rgba(255,112,67,.5);border-radius:28px;padding:38px;background:linear-gradient(150deg,rgba(88,38,180,.52),rgba(17,10,39,.92));backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 26px 60px rgba(0,0,0,.35),0 0 54px rgba(139,61,255,.22);display:grid;grid-template-columns:1.12fr .88fr;gap:36px;overflow:visible}
+    .soon-card::before{content:"";position:absolute;inset:0;border-radius:28px;background:linear-gradient(115deg,transparent 30%,rgba(217,200,255,.10) 48%,transparent 62%);background-size:250% 100%;animation:scan 8s ease-in-out infinite;pointer-events:none}
     .soon-badge{position:absolute;top:-14px;right:26px;z-index:2;background:linear-gradient(135deg,#FF8A5C,var(--coral));color:var(--coral-dark);font-size:.74rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase;border-radius:999px;padding:8px 13px;box-shadow:0 10px 26px rgba(255,112,67,.45)}
     .soon-main{position:relative;z-index:1}
     .soon-main h3{font-size:clamp(1.9rem,3.6vw,2.5rem);margin-top:12px}
@@ -502,7 +510,7 @@
       .stream,.stream-h,.bg-scan,.bg-persp,.bg-nodes,.bg-grid,.cover::before,.kpi::after,.telemetry::before,.soon-card::before,.package-card.featured::before,.holo-rings::before,.holo-rings::after,.float-panel,.fp-alert i,.live-dot,.eq i,.mini-bars i,.bars-chart i,.circuit-divider::before{animation:none!important}
       .bar,html.js .bar,html.js .in .bar{animation:none!important;transform:none}
       .line-path,.spark-path{animation:none!important;stroke-dashoffset:0}
-      .ring svg,.ring svg circle:last-child,.arc-fp,.arc-ab,.arc-band{animation:none!important}
+      .ring svg,.ring svg circle:last-child,.arc-fp,.arc-oee,.arc-ab,.arc-band{animation:none!important}
       .circuit-divider::before{left:50%}
     }
   </style>
@@ -574,16 +582,6 @@
             <svg class="spark" viewBox="0 0 108 30" width="108" height="30"><polyline class="spark-path" pathLength="100" points="0,24 18,18 36,20 54,12 72,14 90,7 108,9"/></svg>
             <span class="demo-tag">Painel ilustrativo</span>
           </div>
-          <div class="float-panel fp-donut" aria-hidden="true">
-            <div class="fd-ring">
-              <svg viewBox="0 0 64 64" width="64" height="64">
-                <circle cx="32" cy="32" r="26" fill="none" stroke="rgba(182,108,255,.18)" stroke-width="8"/>
-                <circle class="arc-fp" cx="32" cy="32" r="26" fill="none" stroke="#B66CFF" stroke-width="8" stroke-linecap="round" stroke-dasharray="163.4" stroke-dashoffset="24"/>
-              </svg>
-              <b class="count" data-count="87" data-suffix="%">87%</b>
-            </div>
-            <div><small>Meta do período</small><span>acompanhada em tempo real</span><span class="demo-tag">Ilustrativo</span></div>
-          </div>
           <div class="float-panel fp-alert" aria-hidden="true"><i></i>Desvio acima da meta detectado<span class="demo-tag" style="margin:0">Ilustrativo</span></div>
           <div class="dashboard">
             <div class="dash-top">
@@ -639,6 +637,28 @@
                   </div>
                   <span class="ring-label">Indicadores conectados<br>em um só painel</span>
                 </div>
+              </div>
+            </div>
+            <div class="dash-meta-row">
+              <div class="dash-meta-card">
+                <div class="fd-ring">
+                  <svg viewBox="0 0 64 64" width="72" height="72">
+                    <circle cx="32" cy="32" r="26" fill="none" stroke="rgba(182,108,255,.18)" stroke-width="8"/>
+                    <circle class="arc-oee" cx="32" cy="32" r="26" fill="none" stroke="#B66CFF" stroke-width="8" stroke-linecap="round" stroke-dasharray="163.4" stroke-dashoffset="36"/>
+                  </svg>
+                  <b class="count" data-count="78" data-suffix="%">78%</b>
+                </div>
+                <div><small>Eficiência da linha (OEE)</small><span class="meta-txt">Paradas, refugo e gargalos visíveis por etapa.</span><span class="demo-tag">Ilustrativo</span></div>
+              </div>
+              <div class="dash-meta-card">
+                <div class="fd-ring">
+                  <svg viewBox="0 0 64 64" width="72" height="72">
+                    <circle cx="32" cy="32" r="26" fill="none" stroke="rgba(182,108,255,.18)" stroke-width="8"/>
+                    <circle class="arc-fp" cx="32" cy="32" r="26" fill="none" stroke="#B66CFF" stroke-width="8" stroke-linecap="round" stroke-dasharray="163.4" stroke-dashoffset="21"/>
+                  </svg>
+                  <b class="count" data-count="87" data-suffix="%">87%</b>
+                </div>
+                <div><small>Meta do período</small><span class="meta-txt">acompanhada em tempo real</span><span class="demo-tag">Ilustrativo</span></div>
               </div>
             </div>
             <div class="dash-foot"><span>Power BI</span><span>DAX</span><span>Modelagem</span><span>IA aplicada</span></div>
