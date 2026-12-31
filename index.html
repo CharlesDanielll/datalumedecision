@@ -332,7 +332,7 @@
       .section-head{display:block}.section-head p{margin-top:16px}.books-grid,.package-grid,.channels-grid,.principles{grid-template-columns:1fr}.package-card.featured{grid-column:auto}
       .partners-panel,.contact-panel{grid-template-columns:1fr;padding:26px}.footer-grid{grid-template-columns:1fr}.book-actions{grid-template-columns:1fr}.btn-guide{text-align:center}
       .dashboard{padding:17px}.dash-top img{width:132px}.kpi-grid{grid-template-columns:1fr}.dash-charts{grid-template-columns:1fr}.cover h3{font-size:1.75rem}
-      .orb{opacity:.4}
+      .orb{opacity:.5}
     }
     @media(prefers-reduced-motion:reduce){
       html{scroll-behavior:auto}
@@ -504,9 +504,10 @@
     }
     @media(max-width:760px){
       .dash-meta-card .pedidos-main b{font-size:1.35rem}
-      .fp-donut{display:none}
+      .fp-donut{position:relative;right:auto;top:auto;margin:14px 0 0}
       .fp-alert{left:0;bottom:-20px;font-size:.76rem;padding:11px 13px}
-      .holo-rings,.stream.s3,.stream.s5{display:none}
+      .holo-rings{width:220px;height:220px;top:-30px;right:-10px}
+      .holo-rings::after{inset:30px}
       .telemetry-grid,.telemetry-band .telemetry-grid{grid-template-columns:1fr}
       .soon-card{padding:26px}
       .soon-notify .btn{width:100%}
@@ -518,7 +519,25 @@
       .ring svg,.ring svg circle:last-child,.arc-fp,.arc-oee,.arc-ab,.arc-band{animation:none!important}
       .circuit-divider::before{left:50%}
     }
-  </style>
+  
+    /* ===== Toque (hover:none): destaque ao entrar em vista + feedback de toque (efeitos-mobile) ===== */
+    @media (hover:none) and (prefers-reduced-motion:no-preference){
+      html.js .book-card.reveal,html.js .package-card.reveal,html.js .channel-card.reveal{transition:opacity .8s cubic-bezier(.22,.8,.3,1),transform .8s cubic-bezier(.22,.8,.3,1),border-color .6s ease,box-shadow .6s ease}
+      html.js .book-card.reveal.in{transform:translateY(-7px);border-color:rgba(182,108,255,.65);box-shadow:0 30px 64px rgba(0,0,0,.35),0 0 44px rgba(139,61,255,.28)}
+      html.js .book-card.featured-book.reveal.in{border-color:rgba(255,112,67,.85);box-shadow:0 30px 64px rgba(0,0,0,.35),0 0 44px rgba(255,112,67,.25)}
+      html.js .book-card.reveal.in .cover-shine{background-position:-40% 0}
+      html.js .package-card.reveal.in{transform:translateY(-6px);border-color:rgba(182,108,255,.6);box-shadow:0 26px 56px rgba(0,0,0,.32),0 0 40px rgba(139,61,255,.22)}
+      html.js .package-card.featured.reveal.in{transform:translateY(-6px);border-color:rgba(182,108,255,.6);box-shadow:0 32px 70px rgba(139,61,255,.3),0 0 64px rgba(255,112,67,.2)}
+      html.js .channel-card.reveal.in{border-color:rgba(182,108,255,.6);box-shadow:0 24px 54px rgba(0,0,0,.3),0 0 44px rgba(139,61,255,.2)}
+      .btn:active{transform:translateY(-2px)}
+      .kpi:active{border-color:rgba(182,108,255,.6);box-shadow:0 0 26px rgba(139,61,255,.25);transform:translateY(-2px)}
+      .proof:active{border-color:rgba(182,108,255,.6);box-shadow:0 10px 30px rgba(139,61,255,.22);transform:translateY(-3px)}
+      .value-card:active{transform:translateY(-4px);border-color:rgba(182,108,255,.6);box-shadow:0 20px 40px rgba(0,0,0,.3),0 0 30px rgba(139,61,255,.18)}
+      .series:active{border-color:rgba(182,108,255,.55);transform:translateX(4px)}
+      .contact-item:active{border-color:rgba(182,108,255,.65);box-shadow:0 0 26px rgba(139,61,255,.25);transform:translateY(-2px)}
+      .principle:active{border-top-color:var(--violet);transform:translateY(-3px)}
+    }
+</style>
 </head>
 <body>
   <div class="bg-fx" aria-hidden="true">
