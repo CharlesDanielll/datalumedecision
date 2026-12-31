@@ -1,0 +1,1390 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<!--MetaPixelCode-->
+<script>
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init','1945246396861661');
+  fbq('track','PageView');
+</script>
+ <noscript><img  src="https://www.facebook.com/tr?id=1945246396861661&ev=PageView&noscript=1"></noscript>
+  <!--EndMetaPixelCode-->
+  
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Datalume Decision — Power BI, IA aplicada e gestão orientada por dados</title>
+  <meta name="description" content="E-books, aulas e conteúdo prático de Power BI e IA aplicada para transformar dados de vendas, operação, produção e finanças em decisões claras.">
+  <meta name="theme-color" content="#0E0A1F">
+  <!-- PRÉVIA LOCAL: ao publicar, manter esta base enquanto o site estiver no GitHub Pages. Se entrar o domínio próprio, trocar a BASE_URL das tags sociais para o domínio final. -->
+  <link rel="canonical" href="https://charlesdanielll.github.io/datalumedecision/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Datalume Decision">
+  <meta property="og:title" content="Datalume Decision — Transformamos dados em decisões">
+  <meta property="og:description" content="Power BI e IA aplicada à gestão: e-books por área, pacotes completos e aulas gratuitas toda quarta, às 20h.">
+  <meta property="og:url" content="https://charlesdanielll.github.io/datalumedecision/">
+  <meta property="og:image" content="https://charlesdanielll.github.io/datalumedecision/assets/logo-datalume-alpha.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Datalume Decision — Transformamos dados em decisões">
+  <meta name="twitter:description" content="E-books e aulas práticas de Power BI e IA aplicada à gestão e aos negócios.">
+  <meta name="twitter:image" content="https://charlesdanielll.github.io/datalumedecision/assets/logo-datalume-alpha.png">
+  <link rel="icon" href="assets/logo-datalume-alpha.png" type="image/png">
+  <script>document.documentElement.classList.add('js');</script>
+  <style>
+    :root{
+      --bg:#0E0A1F; --bg-2:#150C2E; --panel:#1A1136; --panel-2:#211647;
+      --line:rgba(182,108,255,.28); --line-strong:rgba(182,108,255,.52);
+      --purple:#8B3DFF; --violet:#B66CFF; --lav:#D9C8FF; --text:#F5F5F7;
+      --muted:rgba(245,245,247,.72); --faint:rgba(245,245,247,.52);
+      --coral:#FF7043; --coral-dark:#2A1008; --success:#7EE2B8;
+      --shadow:0 24px 70px rgba(0,0,0,.38); --radius:24px;
+      --font:"Aptos","Segoe UI",Inter,system-ui,-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
+      --display:"Aptos Display","Segoe UI",Inter,system-ui,sans-serif;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden}
+    ::selection{background:var(--purple);color:#fff}
+    a{color:inherit}
+    img{max-width:100%;display:block}
+    .container{width:min(1180px,calc(100% - 40px));margin:0 auto}
+
+    /* ===== Fundo tecnológico vivo: aurora + grade + rede de partículas ===== */
+    .bg-fx{position:fixed;inset:0;z-index:-3;overflow:hidden;background:
+      radial-gradient(1100px 620px at 85% -10%,rgba(139,61,255,.20),transparent 65%),
+      radial-gradient(900px 700px at -10% 45%,rgba(139,61,255,.12),transparent 65%),
+      var(--bg)}
+    .orb{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55;will-change:transform}
+    .orb-a{width:560px;height:560px;right:-140px;top:-180px;background:radial-gradient(circle,rgba(139,61,255,.55),transparent 68%);animation:drift-a 26s ease-in-out infinite alternate}
+    .orb-b{width:480px;height:480px;left:-180px;top:38%;background:radial-gradient(circle,rgba(182,108,255,.34),transparent 68%);animation:drift-b 32s ease-in-out infinite alternate}
+    .orb-c{width:420px;height:420px;right:8%;bottom:-220px;background:radial-gradient(circle,rgba(255,112,67,.16),transparent 68%);animation:drift-a 38s ease-in-out infinite alternate-reverse}
+    @keyframes drift-a{from{transform:translate(0,0) scale(1)}to{transform:translate(-70px,60px) scale(1.12)}}
+    @keyframes drift-b{from{transform:translate(0,0) scale(1.05)}to{transform:translate(80px,-50px) scale(.94)}}
+    .bg-grid{position:absolute;inset:0;opacity:.5;background-image:linear-gradient(rgba(182,108,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(182,108,255,.05) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(ellipse 90% 70% at 50% 0%,black 30%,transparent 100%)}
+    #net{position:absolute;inset:0;width:100%;height:100%}
+
+    /* ===== Reveal on scroll ===== */
+    html.js .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.22,.8,.3,1),transform .8s cubic-bezier(.22,.8,.3,1)}
+    html.js .reveal.d1{transition-delay:.08s}html.js .reveal.d2{transition-delay:.16s}html.js .reveal.d3{transition-delay:.24s}
+    html.js .reveal.in{opacity:1;transform:none}
+
+    .skip-link{position:absolute;left:-9999px;top:12px;background:var(--text);color:var(--bg);padding:10px 14px;border-radius:999px;z-index:60;font-weight:700}
+    .skip-link:focus{left:12px}
+
+    /* ===== Header em vidro ===== */
+    .site-header{position:sticky;top:0;z-index:30;background:rgba(14,10,31,.72);backdrop-filter:blur(20px) saturate(1.4);-webkit-backdrop-filter:blur(20px) saturate(1.4);border-bottom:1px solid rgba(182,108,255,.20)}
+    .site-header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:linear-gradient(90deg,transparent,rgba(182,108,255,.65),rgba(255,112,67,.45),transparent)}
+    .header-inner{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:28px}
+    .brand{display:flex;align-items:center;text-decoration:none;min-width:0}
+    .brand img{width:196px;height:auto;max-height:58px;object-fit:contain;filter:drop-shadow(0 4px 18px rgba(139,61,255,.35))}
+    .nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+    .nav a{text-decoration:none;color:var(--muted);font-size:.94rem;font-weight:650;padding:9px 12px;border-radius:999px;transition:.25s ease}
+    .nav a:hover,.nav a:focus-visible{color:var(--text);background:rgba(139,61,255,.18);box-shadow:0 0 18px rgba(139,61,255,.25);outline:none}
+    .nav a.nav-cta{background:var(--coral);color:var(--coral-dark);font-weight:800;margin-left:6px;box-shadow:0 10px 26px rgba(255,112,67,.28)}
+    .nav a.nav-cta:hover{background:#ff8663;color:var(--coral-dark)}
+    .social-row{display:flex;align-items:center;gap:10px}
+    .social-btn{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:12px;color:var(--muted);background:rgba(139,61,255,.10);border:1px solid var(--line-strong);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:.25s ease}
+    .social-btn svg{width:19px;height:19px;flex:none}
+    .social-btn:hover,.social-btn:focus-visible{color:var(--text);background:rgba(139,61,255,.24);box-shadow:0 0 22px rgba(139,61,255,.38);transform:translateY(-2px);outline:none}
+    .footer-social{margin-top:18px}
+
+    /* ===== Tipografia e botões ===== */
+    h1,h2,h3{font-family:var(--display);line-height:1.08;letter-spacing:-.035em;margin:0}
+    .eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--lav);font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+    .eyebrow::before{content:"";width:28px;height:2px;background:var(--coral);border-radius:99px;box-shadow:0 0 12px rgba(255,112,67,.8)}
+    .section-kicker{color:var(--violet);font-size:.78rem;font-weight:850;letter-spacing:.16em;text-transform:uppercase;text-shadow:0 0 22px rgba(182,108,255,.45)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:999px;padding:14px 22px;text-decoration:none;font-weight:800;line-height:1;border:1px solid transparent;transition:transform .25s ease,background .25s ease,border-color .25s ease,box-shadow .25s ease;white-space:nowrap}
+    .btn:hover{transform:translateY(-2px)}
+    .btn:focus-visible,a:focus-visible{outline:3px solid rgba(255,112,67,.72);outline-offset:3px}
+    .btn-coral{background:linear-gradient(135deg,#FF8A5C,var(--coral) 55%,#F4572A);color:var(--coral-dark);box-shadow:0 14px 34px rgba(255,112,67,.30),inset 0 1px 0 rgba(255,255,255,.35)}
+    .btn-coral:hover{background:linear-gradient(135deg,#FF9A70,#FF7A4D 55%,#F4572A);box-shadow:0 18px 42px rgba(255,112,67,.42),inset 0 1px 0 rgba(255,255,255,.35)}
+    .btn-ghost{background:rgba(139,61,255,.10);border-color:var(--line-strong);color:var(--text);backdrop-filter:blur(8px)}
+    .btn-ghost:hover{background:rgba(139,61,255,.22);box-shadow:0 0 24px rgba(139,61,255,.30)}
+    .btn-light{background:var(--text);color:#20103F;box-shadow:0 14px 30px rgba(245,245,247,.14)}
+    .btn-small{padding:12px 17px;font-size:.92rem}
+    .btn-guide{padding:12px 15px}
+
+    /* ===== Hero ===== */
+    .hero{position:relative;padding:96px 0 88px}
+    .hero-grid{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(420px,.88fr);gap:58px;align-items:center}
+    h1{font-size:clamp(2.9rem,5.6vw,4.7rem);max-width:600px;margin-top:22px;font-weight:850}
+    h1 .gradient{display:block;background:linear-gradient(92deg,#fff 5%,var(--lav) 42%,var(--violet) 78%,var(--purple) 100%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sheen 7s ease-in-out infinite alternate;filter:drop-shadow(0 6px 26px rgba(139,61,255,.35))}
+    @keyframes sheen{from{background-position:0% 50%}to{background-position:100% 50%}}
+    .hero-lead{font-size:clamp(1.08rem,2vw,1.28rem);color:var(--muted);max-width:650px;margin:26px 0 0}
+    .hero-lead strong{color:var(--text)}
+    .hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
+    .proof-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:38px;max-width:690px}
+    .proof{border:1px solid rgba(182,108,255,.26);background:linear-gradient(160deg,rgba(58,32,120,.34),rgba(26,17,54,.55));backdrop-filter:blur(10px);border-radius:16px;padding:15px 16px;transition:.3s ease}
+    .proof:hover{border-color:rgba(182,108,255,.6);box-shadow:0 10px 30px rgba(139,61,255,.22);transform:translateY(-3px)}
+    .proof b{display:block;font-size:.98rem;line-height:1.25}
+    .proof span{display:block;color:var(--faint);font-size:.84rem;line-height:1.45;margin-top:4px}
+
+    /* ===== Dashboard holográfico do hero ===== */
+    .dashboard-shell{position:relative;isolation:isolate}
+    .dashboard-shell::before{content:"";position:absolute;inset:11% -4% -5% 12%;background:radial-gradient(circle,rgba(139,61,255,.48),transparent 67%);filter:blur(30px);z-index:-1;animation:pulse-glow 6s ease-in-out infinite alternate}
+    @keyframes pulse-glow{from{opacity:.75}to{opacity:1}}
+    .dashboard{background:linear-gradient(155deg,rgba(46,26,96,.66),rgba(17,10,39,.82));backdrop-filter:blur(18px) saturate(1.3);-webkit-backdrop-filter:blur(18px) saturate(1.3);border:1px solid var(--line-strong);border-radius:28px;box-shadow:var(--shadow),inset 0 1px 0 rgba(255,255,255,.10),0 0 60px rgba(139,61,255,.16);padding:22px;overflow:hidden;position:relative}
+    .dashboard::before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(217,200,255,.10) 48%,transparent 62%);background-size:250% 100%;animation:scan 7s ease-in-out infinite;pointer-events:none}
+    @keyframes scan{0%,55%{background-position:130% 0}90%,100%{background-position:-30% 0}}
+    .dashboard::after{content:"";position:absolute;inset:0;border-radius:28px;padding:1px;background:linear-gradient(150deg,rgba(217,200,255,.55),rgba(139,61,255,.08) 40%,rgba(255,112,67,.35));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+    .dash-top{display:flex;justify-content:space-between;align-items:center;gap:18px;padding-bottom:18px;border-bottom:1px solid rgba(182,108,255,.20)}
+    .dash-top img{width:168px;height:auto}
+    .live-pill{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(126,226,184,.38);color:#C9F5E4;background:rgba(35,120,84,.18);padding:7px 10px;border-radius:999px;font-size:.75rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+    .live-pill::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--success);box-shadow:0 0 0 5px rgba(126,226,184,.12);animation:blink 2.2s ease-in-out infinite}
+    @keyframes blink{0%,100%{opacity:1}50%{opacity:.45}}
+    .dash-title{font-family:var(--display);font-size:1.35rem;font-weight:800;letter-spacing:-.02em;margin-top:20px}
+    .dash-sub{color:var(--faint);font-size:.9rem;margin-top:3px}
+    .kpi-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:18px}
+    .kpi{background:linear-gradient(160deg,rgba(139,61,255,.13),rgba(139,61,255,.05));border:1px solid rgba(182,108,255,.24);border-radius:17px;padding:16px;min-height:112px;transition:.3s ease}
+    .kpi:hover{border-color:rgba(182,108,255,.6);box-shadow:0 0 26px rgba(139,61,255,.25);transform:translateY(-2px)}
+    .kpi small{display:block;color:var(--lav);font-size:.72rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase}
+    .kpi strong{display:block;font-family:var(--display);font-size:1.25rem;line-height:1.2;margin-top:8px}
+    .kpi span{display:block;color:var(--faint);font-size:.82rem;margin-top:5px;line-height:1.4}
+    .dash-charts{display:grid;grid-template-columns:1.55fr .85fr;gap:12px;margin-top:12px}
+    .chart{background:rgba(14,10,31,.55);border:1px solid rgba(182,108,255,.20);border-radius:17px;padding:17px;position:relative;overflow:hidden}
+    .chart-head{display:flex;justify-content:space-between;gap:16px;color:var(--muted);font-size:.84rem}
+    .chart-head b{color:var(--text)}
+    .chart svg{display:block;width:100%;height:auto;margin-top:10px}
+    .line-path{stroke-dasharray:640;stroke-dashoffset:640}
+    html.js .in .line-path{animation:draw 2.4s ease forwards .2s}
+    @keyframes draw{to{stroke-dashoffset:0}}
+    .bars{height:118px;display:flex;align-items:flex-end;gap:12px;padding-top:18px}
+    .bar{flex:1;border-radius:9px 9px 3px 3px;background:linear-gradient(to top,var(--purple),var(--violet));box-shadow:0 0 24px rgba(139,61,255,.30);min-height:22px;transform-origin:bottom}
+    html.js .bar{transform:scaleY(.12)}
+    html.js .in .bar{animation:grow 1.1s cubic-bezier(.22,.8,.3,1) forwards}
+    html.js .in .bar:nth-child(2){animation-delay:.08s}html.js .in .bar:nth-child(3){animation-delay:.16s}html.js .in .bar:nth-child(4){animation-delay:.24s}html.js .in .bar:nth-child(5){animation-delay:.32s}html.js .in .bar:nth-child(6){animation-delay:.40s}html.js .in .bar:nth-child(7){animation-delay:.48s}
+    @keyframes grow{to{transform:scaleY(1)}}
+    .bar:nth-child(1){height:38%}.bar:nth-child(2){height:56%}.bar:nth-child(3){height:47%}.bar:nth-child(4){height:72%}.bar:nth-child(5){height:64%}.bar:nth-child(6){height:88%}.bar:nth-child(7){height:78%}
+    .ring-wrap{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding-top:8px}
+    .ring{position:relative;width:104px;height:104px}
+    .ring svg{display:block;transform:rotate(-90deg)}
+    .ring b{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--display);font-size:1.45rem;font-weight:900;line-height:1}
+    .ring-label{color:var(--faint);font-size:.8rem;text-align:center;line-height:1.4}
+    .dash-foot{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+    .dash-foot span{font-size:.78rem;color:var(--lav);border:1px solid rgba(182,108,255,.26);padding:7px 10px;border-radius:999px;background:rgba(139,61,255,.09)}
+    .dash-meta-row{display:grid;grid-template-columns:1fr;gap:12px;margin-top:12px}
+    .dash-meta-card{display:flex;align-items:center;gap:14px;background:rgba(14,10,31,.55);border:1px solid rgba(182,108,255,.20);border-radius:17px;padding:16px 17px}
+    .dash-meta-card .fd-ring{width:72px;height:72px}
+    .dash-meta-card .fd-ring b{font-size:1.02rem}
+    .dash-meta-card small{display:block;color:var(--lav);font-size:.7rem;font-weight:850;letter-spacing:.13em;text-transform:uppercase}
+    .dash-meta-card .meta-txt{display:block;color:var(--faint);font-size:.82rem;line-height:1.4;margin-top:4px}
+    .arc-oee{animation:arc-oee 5s ease-in-out infinite alternate}
+    @keyframes arc-oee{from{stroke-dashoffset:43}to{stroke-dashoffset:30}}
+
+    /* ===== Seções ===== */
+    section{padding:88px 0;position:relative}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:36px;margin-bottom:38px}
+    .section-head h2{font-size:clamp(2.15rem,4.6vw,3.55rem);max-width:720px;margin-top:16px}
+    .section-head h2 em{font-style:normal;background:linear-gradient(92deg,var(--violet),var(--purple));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .section-head p{color:var(--muted);max-width:520px;margin:0;font-size:1.02rem}
+
+    /* ===== Sobre / foto do fundador ===== */
+    .about{background:linear-gradient(180deg,rgba(139,61,255,.06),rgba(139,61,255,0));border-block:1px solid rgba(182,108,255,.13)}
+    .about-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:52px;align-items:start}
+    .founder-card{position:relative;background:linear-gradient(160deg,rgba(58,32,120,.5),rgba(19,11,42,.85));backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:28px;padding:28px;box-shadow:var(--shadow),0 0 50px rgba(139,61,255,.12);overflow:hidden}
+    .founder-card::after{content:"";position:absolute;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(139,61,255,.36),transparent 68%);right:-130px;top:-130px;pointer-events:none}
+    .founder-photo{position:relative;z-index:1;border-radius:26px;padding:3px;background:linear-gradient(155deg,var(--purple),var(--violet) 55%,rgba(255,112,67,.65));box-shadow:0 26px 60px rgba(0,0,0,.45),0 0 46px rgba(139,61,255,.38)}
+    .founder-photo::before{content:"";position:absolute;inset:-3px;border-radius:28px;background:radial-gradient(420px 200px at 50% -10%,rgba(217,200,255,.35),transparent 70%);pointer-events:none}
+    .founder-photo img{border-radius:23px;width:100%;height:auto;object-fit:cover;position:relative}
+    .founder-photo figcaption{position:absolute;left:14px;bottom:14px;z-index:2;display:inline-flex;align-items:center;gap:8px;background:rgba(14,10,31,.72);backdrop-filter:blur(10px);border:1px solid rgba(182,108,255,.4);color:var(--lav);font-size:.74rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:8px 12px;border-radius:999px}
+    .founder-photo figcaption::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--coral);box-shadow:0 0 12px rgba(255,112,67,.9)}
+    .founder-card h3{position:relative;z-index:1;font-size:2rem;margin-top:24px}
+    .founder-role{position:relative;z-index:1;color:var(--violet);font-weight:800;margin-top:5px}
+    .founder-card p{position:relative;z-index:1;color:var(--muted)}
+    .founder-links{position:relative;z-index:1;display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+    .about-copy h2{font-size:clamp(2.15rem,4.6vw,3.55rem);margin:16px 0 22px}
+    .about-copy h2 em{font-style:normal;background:linear-gradient(92deg,var(--violet),var(--purple));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .about-copy p{color:var(--muted);font-size:1.05rem;margin:0 0 18px}
+    .about-copy p strong{color:var(--text)}
+    .principles{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px}
+    .principle{border-top:2px solid var(--purple);padding-top:16px;transition:.3s ease}
+    .principle:hover{border-top-color:var(--violet);transform:translateY(-3px)}
+    .principle b{display:block;font-size:1rem;line-height:1.3}
+    .principle span{display:block;color:var(--faint);font-size:.9rem;line-height:1.5;margin-top:6px}
+
+    /* ===== Missão & valores ===== */
+    .mission-values{margin-top:64px}
+    .mission-block{position:relative;border:1px solid rgba(182,108,255,.3);border-radius:26px;padding:36px 40px;background:linear-gradient(150deg,rgba(88,38,180,.34),rgba(19,11,42,.85));backdrop-filter:blur(12px);overflow:hidden;box-shadow:0 18px 48px rgba(0,0,0,.25)}
+    .mission-block::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:linear-gradient(180deg,var(--purple),var(--violet),var(--coral))}
+    .mission-block::after{content:"";position:absolute;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(139,61,255,.3),transparent 68%);right:-120px;top:-140px;pointer-events:none}
+    .mission-text{position:relative;z-index:1;font-family:var(--display);font-size:clamp(1.35rem,2.6vw,1.9rem);font-weight:700;line-height:1.45;letter-spacing:-.01em;margin:16px 0 0;max-width:900px}
+    .values-block{margin-top:52px}
+    .values-block h3{font-size:clamp(1.7rem,3.4vw,2.5rem);margin:14px 0 10px}
+    .values-intro{color:var(--muted);max-width:640px;margin:0}
+    .values-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:30px}
+    .value-card{border:1px solid rgba(182,108,255,.24);border-radius:20px;padding:22px;background:linear-gradient(170deg,rgba(46,26,96,.42),rgba(20,12,43,.8));backdrop-filter:blur(10px);transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease}
+    .value-card:hover{transform:translateY(-4px);border-color:rgba(182,108,255,.6);box-shadow:0 20px 40px rgba(0,0,0,.3),0 0 30px rgba(139,61,255,.18)}
+    .value-card b{display:block;font-size:1.02rem;line-height:1.3}
+    .value-card span{display:block;color:var(--muted);font-size:.92rem;line-height:1.55;margin-top:8px}
+    .value-card em{display:inline-block;font-style:normal;margin-top:14px;font-size:.7rem;font-weight:850;letter-spacing:.12em;text-transform:uppercase;color:var(--lav);border:1px solid rgba(182,108,255,.38);border-radius:999px;padding:5px 9px;background:rgba(14,10,31,.35)}
+
+    /* ===== E-books ===== */
+    .books-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+    .book-card{display:flex;flex-direction:column;background:linear-gradient(180deg,rgba(46,26,96,.5),rgba(20,12,43,.82));backdrop-filter:blur(12px);border:1px solid rgba(182,108,255,.26);border-radius:26px;overflow:hidden;box-shadow:0 18px 48px rgba(0,0,0,.25);transition:transform .35s ease,border-color .35s ease,box-shadow .35s ease}
+    .book-card:hover{transform:translateY(-7px);border-color:rgba(182,108,255,.65);box-shadow:0 30px 64px rgba(0,0,0,.35),0 0 44px rgba(139,61,255,.28)}
+    .book-card.featured-book{border-color:rgba(255,112,67,.55)}
+    .book-card.featured-book:hover{border-color:rgba(255,112,67,.85);box-shadow:0 30px 64px rgba(0,0,0,.35),0 0 44px rgba(255,112,67,.25)}
+    .cover{min-height:238px;padding:24px;position:relative;overflow:hidden;background:radial-gradient(300px 200px at 90% 0%,rgba(182,108,255,.42),transparent 65%),linear-gradient(150deg,#2A1660,#150C31);border-bottom:1px solid rgba(182,108,255,.24)}
+    .cover::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(182,108,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(182,108,255,.07) 1px,transparent 1px);background-size:34px 34px;mask-image:linear-gradient(160deg,black,transparent 75%)}
+    .cover-shine{position:absolute;inset:0;background:linear-gradient(115deg,transparent 32%,rgba(217,200,255,.14) 50%,transparent 66%);background-size:260% 100%;background-position:140% 0;transition:background-position 1s ease;pointer-events:none}
+    .book-card:hover .cover-shine{background-position:-40% 0}
+    .cover::after{content:"";position:absolute;right:22px;bottom:22px;width:96px;height:54px;border-radius:12px;border:1px solid rgba(182,108,255,.4);background:linear-gradient(90deg,rgba(139,61,255,.22) 0 28%,transparent 28% 32%,rgba(139,61,255,.32) 32% 58%,transparent 58% 62%,rgba(182,108,255,.4) 62% 100%);opacity:.9;box-shadow:0 0 22px rgba(139,61,255,.25)}
+    .cover-top{display:flex;justify-content:space-between;align-items:center;gap:14px;position:relative;z-index:1}
+    .cover-top img{width:132px;height:auto}
+    .area{font-size:.68rem;font-weight:850;letter-spacing:.14em;text-transform:uppercase;color:var(--lav);border:1px solid rgba(182,108,255,.38);border-radius:999px;padding:6px 8px;white-space:nowrap;background:rgba(14,10,31,.35);backdrop-filter:blur(6px)}
+    .cover h3{font-size:2rem;max-width:290px;margin-top:34px;position:relative;z-index:1}
+    .cover p{color:var(--muted);margin:10px 0 0;max-width:290px;position:relative;z-index:1;line-height:1.45}
+    .book-body{display:flex;flex-direction:column;flex:1;padding:24px}
+    .book-body>p{color:var(--muted);margin:0}
+    .book-body ul{list-style:none;padding:0;margin:20px 0 24px;display:grid;gap:10px}
+    .book-body li{position:relative;color:rgba(245,245,247,.84);padding-left:22px;line-height:1.45;font-size:.94rem}
+    .book-body li::before{content:"";position:absolute;left:0;top:.52em;width:8px;height:8px;border-radius:50%;background:var(--violet);box-shadow:0 0 0 4px rgba(139,61,255,.13),0 0 12px rgba(182,108,255,.6)}
+    .format{margin-top:auto;color:var(--faint);font-size:.83rem;border-top:1px solid rgba(182,108,255,.16);padding-top:16px}
+    .price-row{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-top:16px}
+    .price small{display:block;color:var(--faint);font-size:.78rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase}
+    .price .old{color:var(--faint);text-decoration:line-through;font-size:.95rem;margin-right:8px}
+    .price .current{font-family:var(--display);font-size:2rem;font-weight:900;letter-spacing:-.04em}
+    .launch{color:var(--coral);font-size:.78rem;font-weight:850;letter-spacing:.08em;text-transform:uppercase;text-align:right}
+    .book-actions{display:grid;grid-template-columns:1fr auto;gap:10px;margin-top:18px}
+
+    /* ===== Pacotes ===== */
+    .packages{background:linear-gradient(180deg,rgba(139,61,255,.07),rgba(139,61,255,.015));border-block:1px solid rgba(182,108,255,.13)}
+    .package-grid{display:grid;grid-template-columns:1fr 1fr 1.22fr;gap:20px;align-items:stretch}
+    .package-card{position:relative;display:flex;flex-direction:column;background:linear-gradient(170deg,rgba(46,26,96,.42),rgba(20,12,43,.85));backdrop-filter:blur(12px);border:1px solid rgba(182,108,255,.27);border-radius:26px;padding:28px;transition:transform .35s ease,border-color .35s ease,box-shadow .35s ease}
+    .package-card:hover{transform:translateY(-6px);border-color:rgba(182,108,255,.6);box-shadow:0 26px 56px rgba(0,0,0,.32),0 0 40px rgba(139,61,255,.22)}
+    .package-card.featured{background:linear-gradient(160deg,rgba(88,38,180,.62),rgba(22,12,48,.9));border-color:rgba(255,112,67,.62);box-shadow:0 24px 60px rgba(139,61,255,.25),0 0 54px rgba(255,112,67,.12);transform:translateY(-10px)}
+    .package-card.featured:hover{transform:translateY(-16px);box-shadow:0 32px 70px rgba(139,61,255,.3),0 0 64px rgba(255,112,67,.2)}
+    .package-badge{position:absolute;top:-14px;right:22px;background:linear-gradient(135deg,#FF8A5C,var(--coral));color:var(--coral-dark);font-size:.72rem;font-weight:900;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:7px 10px;box-shadow:0 10px 24px rgba(255,112,67,.4)}
+    .package-card h3{font-size:1.75rem;margin-top:12px}
+    .package-card .includes{color:var(--muted);margin:12px 0 0}
+    .package-card ul{list-style:none;padding:0;margin:20px 0 24px;display:grid;gap:9px;color:rgba(245,245,247,.85)}
+    .package-card li::before{content:"✓";color:var(--violet);font-weight:900;margin-right:9px;text-shadow:0 0 12px rgba(182,108,255,.7)}
+    .package-price{margin-top:auto;border-top:1px solid rgba(182,108,255,.18);padding-top:20px}
+    .package-price .current{font-family:var(--display);font-size:2.35rem;font-weight:900;letter-spacing:-.04em}
+    .saving{display:block;color:var(--lav);font-size:.9rem;margin-top:2px}
+    .package-card .btn{margin-top:18px;width:100%}
+
+    /* ===== Canais / aulas ===== */
+    .channels-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:20px}
+    .channel-card{border:1px solid rgba(182,108,255,.27);border-radius:28px;padding:32px;background:linear-gradient(150deg,rgba(46,26,96,.5),rgba(17,10,39,.86));backdrop-filter:blur(12px);position:relative;overflow:hidden;transition:border-color .35s ease,box-shadow .35s ease}
+    .channel-card:hover{border-color:rgba(182,108,255,.6);box-shadow:0 24px 54px rgba(0,0,0,.3),0 0 44px rgba(139,61,255,.2)}
+    .channel-card::after{content:"";position:absolute;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(139,61,255,.30),transparent 68%);right:-140px;bottom:-160px;pointer-events:none}
+    .channel-card::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(182,108,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(182,108,255,.05) 1px,transparent 1px);background-size:40px 40px;mask-image:radial-gradient(300px 220px at 85% 100%,black,transparent 75%);pointer-events:none}
+    .channel-card h3{font-size:2.15rem;max-width:520px;margin-top:14px;position:relative;z-index:1}
+    .channel-card p{color:var(--muted);max-width:560px;position:relative;z-index:1}
+    .schedule{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0;position:relative;z-index:1}
+    .schedule span{border:1px solid rgba(182,108,255,.3);background:rgba(139,61,255,.10);padding:9px 12px;border-radius:999px;color:var(--lav);font-size:.88rem;font-weight:700}
+    .channel-card .btn{position:relative;z-index:1}
+    .series-list{display:grid;gap:12px;margin-top:22px;position:relative;z-index:1}
+    .series{border:1px solid rgba(182,108,255,.22);border-radius:16px;padding:15px 16px;background:rgba(14,10,31,.45);transition:.3s ease}
+    .series:hover{border-color:rgba(182,108,255,.55);transform:translateX(4px)}
+    .series b{display:block}
+    .series span{color:var(--faint);font-size:.9rem}
+
+    /* ===== Parcerias / contato / rodapé ===== */
+    .partners-panel{border:1px dashed rgba(182,108,255,.45);border-radius:28px;padding:34px;background:linear-gradient(150deg,rgba(139,61,255,.10),rgba(139,61,255,.03));backdrop-filter:blur(10px);display:grid;grid-template-columns:1fr;gap:30px;align-items:start}
+    .partners-panel h2{font-size:clamp(2rem,4vw,3.1rem);margin-top:14px}
+    .partners-panel p{color:var(--muted);max-width:650px}
+    .partner-slots{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+    .partner-slots span{border:1px solid rgba(182,108,255,.24);color:var(--faint);border-radius:999px;padding:8px 11px;font-size:.82rem}
+    .partner-form{display:grid;grid-template-columns:1fr 1fr;gap:14px;width:100%}
+    .partner-form .field{display:grid;gap:7px}
+    .partner-form .field.full{grid-column:1/-1}
+    .partner-form label{font-size:.78rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--lav)}
+    .partner-form input,.partner-form select,.partner-form textarea{width:100%;box-sizing:border-box;background:rgba(14,10,31,.55);border:1px solid rgba(182,108,255,.32);border-radius:14px;padding:13px 15px;color:var(--text);font:inherit;font-size:.95rem;backdrop-filter:blur(8px);transition:border-color .25s ease,box-shadow .25s ease}
+    .partner-form select option{background:var(--panel);color:var(--text)}
+    .partner-form textarea{resize:vertical;min-height:110px}
+    .partner-form input:focus,.partner-form select:focus,.partner-form textarea:focus{outline:none;border-color:rgba(182,108,255,.75);box-shadow:0 0 0 3px rgba(139,61,255,.22),0 0 22px rgba(139,61,255,.20)}
+    .partner-form .btn{justify-self:start;cursor:pointer;font:inherit}
+    .partner-mail-note{grid-column:1/-1;color:var(--faint);font-size:.88rem;margin:0}
+    .partner-mail-note a{color:var(--lav)}
+    .partner-thanks{grid-column:1/-1;border:1px solid rgba(126,226,184,.45);background:rgba(126,226,184,.08);border-radius:16px;padding:16px 18px;color:var(--text)}
+    .partner-thanks b{color:var(--success)}
+    @media(max-width:760px){.partner-form{grid-template-columns:1fr}}
+    .contact{padding-bottom:0}
+    .contact-panel{border-radius:30px;padding:38px;background:linear-gradient(135deg,rgba(139,61,255,.34),rgba(26,17,54,.92) 48%);backdrop-filter:blur(14px);border:1px solid var(--line-strong);display:grid;grid-template-columns:1.15fr .85fr;gap:36px;box-shadow:var(--shadow),0 0 60px rgba(139,61,255,.16);position:relative;overflow:hidden}
+    .contact-panel h2{font-size:clamp(2.1rem,4.5vw,3.4rem);margin-top:14px}
+    .contact-panel p{color:var(--muted);max-width:590px}
+    .contact-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+    .contact-list{display:grid;gap:12px;align-content:center;position:relative;z-index:1}
+    .contact-item{display:block;text-decoration:none;border:1px solid rgba(182,108,255,.27);background:rgba(14,10,31,.45);border-radius:17px;padding:17px 18px;transition:.3s ease}
+    .contact-item:hover{border-color:rgba(182,108,255,.65);box-shadow:0 0 26px rgba(139,61,255,.25);transform:translateY(-2px)}
+    .contact-item small{display:block;color:var(--violet);font-size:.72rem;font-weight:850;letter-spacing:.13em;text-transform:uppercase}
+    .contact-item b{display:block;margin-top:3px;overflow-wrap:anywhere}
+    .site-footer{margin-top:88px;border-top:1px solid rgba(182,108,255,.16);background:rgba(9,6,22,.62);backdrop-filter:blur(10px)}
+    .footer-grid{display:grid;grid-template-columns:1.35fr .65fr .8fr;gap:36px;padding:46px 0 34px}
+    .footer-grid img{width:188px;height:auto}
+    .footer-grid p{color:var(--faint);max-width:420px}
+    .footer-grid h3{font-size:.82rem;letter-spacing:.13em;text-transform:uppercase;color:var(--lav);margin-bottom:16px}
+    .footer-links{display:grid;gap:9px}
+    .footer-links a{color:var(--muted);text-decoration:none}
+    .footer-links a:hover{color:var(--text);text-decoration:underline;text-underline-offset:4px}
+    .footer-bottom{border-top:1px solid rgba(182,108,255,.13);padding:19px 0 24px;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;color:var(--faint);font-size:.86rem}
+
+    @media(max-width:1080px){
+      .hero-grid{grid-template-columns:1fr;gap:42px}.dashboard-shell{max-width:720px}.books-grid{grid-template-columns:repeat(2,1fr)}
+      .package-grid{grid-template-columns:1fr 1fr}.package-card.featured{grid-column:span 2;transform:none}.package-card.featured:hover{transform:translateY(-6px)}.about-grid{grid-template-columns:1fr}
+      .founder-card{max-width:520px}
+    }
+    @media(max-width:760px){
+      .container{width:min(100% - 28px,1180px)}section{padding:64px 0}.hero{padding:58px 0 64px}.header-inner{padding:12px 0;align-items:flex-start;flex-direction:column;gap:10px}
+      .brand img{width:168px}.nav{justify-content:flex-start}.nav a{padding:7px 9px;font-size:.88rem}.proof-row{grid-template-columns:1fr}
+      .section-head{display:block}.section-head p{margin-top:16px}.books-grid,.package-grid,.channels-grid,.principles{grid-template-columns:1fr}.package-card.featured{grid-column:auto}
+      .partners-panel,.contact-panel{grid-template-columns:1fr;padding:26px}.footer-grid{grid-template-columns:1fr}.book-actions{grid-template-columns:1fr}.btn-guide{text-align:center}
+      .dashboard{padding:17px}.dash-top img{width:132px}.kpi-grid{grid-template-columns:1fr}.dash-charts{grid-template-columns:1fr}.cover h3{font-size:1.75rem}
+      .orb{opacity:.5}
+    }
+    @media(prefers-reduced-motion:reduce){
+      html{scroll-behavior:auto}
+      .btn,.proof,.kpi,.book-card,.package-card,.series,.contact-item,.principle{transition:none}
+      .btn:hover,.proof:hover,.kpi:hover,.book-card:hover,.package-card:hover,.package-card.featured:hover,.contact-item:hover{transform:none}
+      .orb,.dashboard::before,h1 .gradient,.live-pill::before,.dashboard-shell::before{animation:none}
+      html.js .reveal{opacity:1;transform:none;transition:none}
+      html.js .bar{transform:none}html.js .in .bar{animation:none}
+      .line-path{stroke-dashoffset:0}html.js .in .line-path{animation:none}
+    }
+  </style>
+
+  <style>
+    /* ===== V3 — SALA DE COMANDO DE DADOS (camada visual intensificada) ===== */
+    /* Fundo denso e vivo: auroras fortes + grade + nós + circuitos + varredura */
+    .bg-fx{background:
+      radial-gradient(1200px 700px at 85% -10%,rgba(139,61,255,.34),transparent 65%),
+      radial-gradient(1000px 760px at -10% 45%,rgba(139,61,255,.20),transparent 65%),
+      radial-gradient(900px 560px at 50% 118%,rgba(255,112,67,.12),transparent 62%),
+      var(--bg)}
+    .bg-fx::after{content:"";position:absolute;inset:0;background:radial-gradient(120% 92% at 50% 42%,transparent 52%,rgba(5,3,14,.6) 100%);pointer-events:none;z-index:2}
+    .orb{opacity:.9;filter:blur(58px)}
+    .orb-a{background:radial-gradient(circle,rgba(139,61,255,.72),transparent 68%)}
+    .orb-b{background:radial-gradient(circle,rgba(182,108,255,.52),transparent 68%)}
+    .orb-c{background:radial-gradient(circle,rgba(255,112,67,.30),transparent 68%)}
+    .bg-grid{opacity:.9;background-image:linear-gradient(rgba(182,108,255,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(182,108,255,.09) 1px,transparent 1px);animation:grid-pan 13s linear infinite}
+    @keyframes grid-pan{from{background-position:0 0,0 0}to{background-position:0 56px,56px 0}}
+    .bg-persp{position:absolute;left:-30%;right:-30%;bottom:-14%;height:48%;background-image:linear-gradient(rgba(182,108,255,.17) 1px,transparent 1px),linear-gradient(90deg,rgba(182,108,255,.17) 1px,transparent 1px);background-size:54px 54px;transform:perspective(430px) rotateX(63deg);transform-origin:50% 100%;animation:floor-flow 2.6s linear infinite;-webkit-mask-image:linear-gradient(to top,black 26%,transparent 92%);mask-image:linear-gradient(to top,black 26%,transparent 92%);opacity:.55}
+    @keyframes floor-flow{from{background-position:0 0,0 0}to{background-position:0 54px,0 0}}
+    .bg-nodes{position:absolute;inset:0;background-image:radial-gradient(rgba(182,108,255,.55) 1.6px,transparent 1.8px),radial-gradient(rgba(217,200,255,.42) 1.2px,transparent 1.4px);background-size:132px 132px,212px 212px;background-position:0 0,66px 90px;animation:nodes-pulse 3.4s ease-in-out infinite alternate}
+    @keyframes nodes-pulse{from{opacity:.16}to{opacity:.5}}
+    .stream{position:absolute;top:-24%;width:2px;height:170px;border-radius:99px;background:linear-gradient(180deg,transparent,rgba(182,108,255,.85) 55%,rgba(217,200,255,.95));box-shadow:0 0 14px rgba(139,61,255,.55);opacity:0;animation:stream-fall linear infinite}
+    .stream.s1{left:7%;animation-duration:7s}
+    .stream.s2{left:23%;animation-duration:9.5s;animation-delay:2.2s;height:215px}
+    .stream.s3{left:41%;animation-duration:8s;animation-delay:4.5s}
+    .stream.s4{left:63%;animation-duration:10.5s;animation-delay:1.4s;height:195px}
+    .stream.s5{left:79%;animation-duration:7.6s;animation-delay:3.4s}
+    .stream.s6{left:93%;animation-duration:9s;animation-delay:5.6s;height:205px}
+    .stream.coral{background:linear-gradient(180deg,transparent,rgba(255,112,67,.85) 55%,rgba(255,176,143,.95));box-shadow:0 0 14px rgba(255,112,67,.55)}
+    @keyframes stream-fall{0%{transform:translateY(0);opacity:0}8%{opacity:.95}70%{opacity:.7}100%{transform:translateY(138vh);opacity:0}}
+    .stream-h{position:absolute;left:-16%;height:2px;width:250px;border-radius:99px;background:linear-gradient(90deg,transparent,rgba(182,108,255,.7) 55%,rgba(217,200,255,.9));box-shadow:0 0 12px rgba(139,61,255,.45);opacity:0;animation:stream-right linear infinite}
+    .stream-h.h1{top:24%;animation-duration:11s;animation-delay:1s}
+    .stream-h.h2{top:63%;animation-duration:13.5s;animation-delay:6s}
+    @keyframes stream-right{0%{transform:translateX(0);opacity:0}10%{opacity:.85}75%{opacity:.6}100%{transform:translateX(128vw);opacity:0}}
+    .bg-scan{position:absolute;left:0;right:0;top:-170px;height:160px;background:linear-gradient(180deg,transparent,rgba(139,61,255,.09) 55%,rgba(182,108,255,.15));animation:scan-y 9s linear infinite;pointer-events:none}
+    @keyframes scan-y{from{transform:translateY(0)}to{transform:translateY(135vh)}}
+
+    /* Divisor de circuito entre seções */
+    .circuit-divider{width:min(1180px,calc(100% - 40px));margin:0 auto;height:2px;position:relative;z-index:1;background:linear-gradient(90deg,transparent,rgba(182,108,255,.4) 18%,rgba(182,108,255,.4) 82%,transparent)}
+    .circuit-divider::before{content:"";position:absolute;top:50%;left:2%;width:9px;height:9px;margin-top:-4.5px;border-radius:50%;background:var(--violet);box-shadow:0 0 16px rgba(182,108,255,.95);animation:travel 7.5s linear infinite}
+    .circuit-divider::after{content:"";position:absolute;top:50%;left:50%;width:11px;height:11px;margin:-5.5px 0 0 -5.5px;transform:rotate(45deg);background:var(--bg);border:2px solid var(--violet);box-shadow:0 0 14px rgba(182,108,255,.8)}
+    @keyframes travel{from{left:2%}to{left:96%}}
+
+    /* Hero: composição de painéis holográficos sobrepostos (capa de vídeo) */
+    .holo-rings{position:absolute;top:-52px;right:-34px;width:340px;height:340px;z-index:-1;pointer-events:none}
+    .holo-rings::before,.holo-rings::after{content:"";position:absolute;border-radius:50%}
+    .holo-rings::before{inset:0;border:1px dashed rgba(182,108,255,.42);animation:spin 42s linear infinite}
+    .holo-rings::after{inset:46px;border:1px solid rgba(139,61,255,.35);border-top-color:rgba(255,112,67,.65);animation:spin-rev 27s linear infinite}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    @keyframes spin-rev{to{transform:rotate(-360deg)}}
+    .float-panel{position:absolute;z-index:3;background:linear-gradient(155deg,rgba(58,32,120,.82),rgba(17,10,39,.92));backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line-strong);border-radius:18px;box-shadow:0 22px 50px rgba(0,0,0,.45),0 0 34px rgba(139,61,255,.30);padding:14px 16px;animation:float-y 7s ease-in-out infinite alternate}
+    .float-panel small{display:block;color:var(--lav);font-size:.66rem;font-weight:850;letter-spacing:.13em;text-transform:uppercase}
+    .demo-tag{display:block;color:var(--faint);font-size:.66rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;margin-top:5px}
+    .dash-meta-card .pedidos-main b{display:block;font-family:var(--display);font-size:1.75rem;font-weight:900;line-height:1.1;margin-top:5px}
+    .dash-meta-card .spark{display:block;margin-top:7px}
+    .fp-donut{right:-36px;top:36%;display:flex;align-items:center;gap:12px;animation-delay:1.2s}
+    .fd-ring{position:relative;width:64px;height:64px;flex:none}
+    .fd-ring svg{transform:rotate(-90deg);display:block}
+    .fd-ring b{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--display);font-size:.9rem;font-weight:900}
+    .fp-donut span{display:block;color:var(--faint);font-size:.78rem;line-height:1.35;max-width:112px}
+    .fp-alert{left:-26px;bottom:-26px;display:flex;align-items:center;gap:10px;font-size:.82rem;font-weight:700;animation-delay:2.1s}
+    .fp-alert i{width:9px;height:9px;border-radius:50%;background:var(--coral);box-shadow:0 0 0 5px rgba(255,112,67,.15),0 0 14px rgba(255,112,67,.9);animation:blink 1.8s ease-in-out infinite;flex:none}
+    @keyframes float-y{from{transform:translateY(-6px)}to{transform:translateY(9px)}}
+    .count{font-variant-numeric:tabular-nums}
+    .arc-fp{animation:arc-fp 5s ease-in-out infinite alternate}
+    @keyframes arc-fp{from{stroke-dashoffset:32}to{stroke-dashoffset:19}}
+
+    /* Hero: gráficos em loop contínuo (CSS puro, sem depender de JS) */
+    .bar{animation:barwave 2.8s ease-in-out infinite;transform-origin:bottom}
+    html.js .bar{transform:none;animation:barwave 2.8s ease-in-out infinite}
+    html.js .in .bar{animation:barwave 2.8s ease-in-out infinite}
+    .bar:nth-child(2),html.js .in .bar:nth-child(2){animation-delay:.3s}
+    .bar:nth-child(3),html.js .in .bar:nth-child(3){animation-delay:.6s}
+    .bar:nth-child(4),html.js .in .bar:nth-child(4){animation-delay:.9s}
+    .bar:nth-child(5),html.js .in .bar:nth-child(5){animation-delay:1.2s}
+    .bar:nth-child(6),html.js .in .bar:nth-child(6){animation-delay:1.5s}
+    .bar:nth-child(7),html.js .in .bar:nth-child(7){animation-delay:1.8s}
+    @keyframes barwave{0%,100%{transform:scaleY(.48)}50%{transform:scaleY(1)}}
+    .line-path{animation:drawloop 7s ease-in-out infinite}
+    html.js .in .line-path{animation:drawloop 7s ease-in-out infinite}
+    @keyframes drawloop{0%{stroke-dashoffset:640}42%{stroke-dashoffset:0}78%{stroke-dashoffset:0}100%{stroke-dashoffset:640}}
+    .ring svg{animation:spin 26s linear infinite}
+    .ring svg circle:last-child{animation:arc-hero 5s ease-in-out infinite alternate}
+    @keyframes arc-hero{from{stroke-dashoffset:84}to{stroke-dashoffset:52}}
+    .kpi{position:relative;overflow:hidden}
+    .kpi::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,rgba(217,200,255,.13) 50%,transparent 65%);background-size:250% 100%;animation:scan 6s ease-in-out infinite;pointer-events:none}
+    .cover::before{animation:grid-pan 11s linear infinite}
+
+    /* Telemetria holográfica (Sobre / E-books) */
+    .telemetry{margin-top:30px;border:1px solid var(--line-strong);border-radius:20px;background:linear-gradient(155deg,rgba(46,26,96,.78),rgba(14,10,31,.94));box-shadow:0 18px 44px rgba(0,0,0,.34),0 0 34px rgba(139,61,255,.18);padding:18px 20px;position:relative;overflow:hidden}
+    .telemetry::before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 32%,rgba(217,200,255,.09) 50%,transparent 66%);background-size:260% 100%;animation:scan 8s ease-in-out infinite;pointer-events:none}
+    .telemetry-head{display:flex;align-items:center;gap:9px;color:var(--lav);font-size:.72rem;font-weight:850;letter-spacing:.13em;text-transform:uppercase;position:relative;z-index:1}
+    .live-dot{width:8px;height:8px;border-radius:50%;background:var(--success);box-shadow:0 0 0 5px rgba(126,226,184,.12),0 0 12px rgba(126,226,184,.85);animation:blink 2s ease-in-out infinite;flex:none}
+    .telemetry-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:16px;position:relative;z-index:1;align-items:center}
+    .tele-item small{display:block;color:var(--lav);font-size:.68rem;font-weight:850;letter-spacing:.13em;text-transform:uppercase;margin-bottom:8px}
+    .tele-item .demo-tag{margin-top:7px}
+    .spark-path{fill:none;stroke:var(--violet);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:100;animation:sparkloop 6.5s ease-in-out infinite}
+    @keyframes sparkloop{0%{stroke-dashoffset:100}45%{stroke-dashoffset:0}80%{stroke-dashoffset:0}100%{stroke-dashoffset:100}}
+    .mini-bars{display:flex;align-items:flex-end;gap:5px;height:44px}
+    .mini-bars i{flex:1;border-radius:4px 4px 2px 2px;background:linear-gradient(to top,var(--purple),var(--violet));box-shadow:0 0 12px rgba(139,61,255,.3);transform-origin:bottom;animation:barwave 2.6s ease-in-out infinite}
+    .mini-bars i:nth-child(2n){animation-delay:.35s}.mini-bars i:nth-child(3n){animation-delay:.7s}.mini-bars i:nth-child(4n){animation-delay:1.05s}
+    .tele-donut{display:flex;align-items:center;gap:11px}
+    .tele-donut .fd-ring{width:56px;height:56px}
+    .tele-donut .fd-ring b{font-size:.82rem}
+    .arc-ab{animation:arc-ab 5.5s ease-in-out infinite alternate}
+    @keyframes arc-ab{from{stroke-dashoffset:22}to{stroke-dashoffset:9}}
+    .telemetry-band{margin:0 0 26px}
+    .telemetry-band .telemetry-grid{grid-template-columns:1.25fr 1fr .74fr}
+    .bars-chart{display:flex;align-items:flex-end;gap:6px;height:76px}
+    .bars-chart i{flex:1;border-radius:5px 5px 2px 2px;background:linear-gradient(to top,var(--purple),var(--violet));box-shadow:0 0 16px rgba(139,61,255,.32);transform-origin:bottom;animation:barwave 3s ease-in-out infinite}
+    .bars-chart i:nth-child(2n){animation-delay:.3s}.bars-chart i:nth-child(3n){animation-delay:.6s}.bars-chart i:nth-child(4n){animation-delay:.9s}.bars-chart i:nth-child(5n){animation-delay:1.2s}
+    .arc-band{animation:arc-band 5.5s ease-in-out infinite alternate}
+    @keyframes arc-band{from{stroke-dashoffset:64}to{stroke-dashoffset:42}}
+    .band-donut .fd-ring{width:84px;height:84px}
+    .band-donut .fd-ring b{font-size:1.05rem}
+
+    /* Pacote em destaque: borda de energia fluindo */
+    .package-card.featured::before{content:"";position:absolute;inset:0;border-radius:26px;padding:1px;background:linear-gradient(140deg,rgba(255,112,67,.85),rgba(139,61,255,.25) 35%,rgba(182,108,255,.7) 65%,rgba(255,112,67,.85));background-size:280% 280%;animation:border-flow 7s ease infinite;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+    @keyframes border-flow{0%,100%{background-position:0% 40%}50%{background-position:100% 60%}}
+
+    /* Faixa ao vivo no card do YouTube */
+    .live-strip{display:flex;align-items:center;gap:14px;margin:0 0 22px;position:relative;z-index:1;border:1px solid rgba(182,108,255,.32);background:rgba(14,10,31,.55);border-radius:14px;padding:12px 16px}
+    .eq{display:flex;align-items:flex-end;gap:4px;height:26px;flex:none}
+    .eq i{width:5px;height:100%;border-radius:3px;background:linear-gradient(to top,var(--purple),var(--violet));transform-origin:bottom;animation:eq-bounce 1.1s ease-in-out infinite}
+    .eq i:nth-child(2){animation-delay:.14s}.eq i:nth-child(3){animation-delay:.28s}.eq i:nth-child(4){animation-delay:.42s}.eq i:nth-child(5){animation-delay:.56s}
+    @keyframes eq-bounce{0%,100%{transform:scaleY(.28)}50%{transform:scaleY(1)}}
+    .live-strip b{font-size:.92rem;display:block;line-height:1.3}
+    .live-strip span{color:var(--faint);font-size:.82rem;display:block;line-height:1.35}
+
+    /* ===== Seção Em breve — Aulas gravadas por área ===== */
+    .soon-card{position:relative;border:1px solid rgba(255,112,67,.5);border-radius:28px;padding:38px;background:linear-gradient(150deg,rgba(88,38,180,.52),rgba(17,10,39,.92));backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 26px 60px rgba(0,0,0,.35),0 0 54px rgba(139,61,255,.22);display:grid;grid-template-columns:1.12fr .88fr;gap:36px;overflow:visible}
+    .soon-card::before{content:"";position:absolute;inset:0;border-radius:28px;background:linear-gradient(115deg,transparent 30%,rgba(217,200,255,.10) 48%,transparent 62%);background-size:250% 100%;animation:scan 8s ease-in-out infinite;pointer-events:none}
+    .soon-badge{position:absolute;top:-14px;right:26px;z-index:2;background:linear-gradient(135deg,#FF8A5C,var(--coral));color:var(--coral-dark);font-size:.74rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase;border-radius:999px;padding:8px 13px;box-shadow:0 10px 26px rgba(255,112,67,.45)}
+    .soon-main{position:relative;z-index:1}
+    .soon-main h3{font-size:clamp(1.9rem,3.6vw,2.5rem);margin-top:12px}
+    .soon-main>p{color:var(--muted);margin:14px 0 0;max-width:560px}
+    .soon-areas{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 24px}
+    .soon-areas span{border:1px solid rgba(182,108,255,.38);background:rgba(139,61,255,.12);padding:9px 13px;border-radius:999px;color:var(--lav);font-weight:700;font-size:.9rem}
+    .course-areas{display:grid;gap:12px;margin:22px 0 24px}
+    .course-area{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;border:1px solid rgba(182,108,255,.32);background:rgba(139,61,255,.10);border-radius:18px;padding:16px 18px}
+    .course-area-info strong{display:block;font-family:var(--display);font-size:1.05rem;letter-spacing:-.01em}
+    .course-area-info span{color:var(--lav);font-size:.85rem;font-weight:700}
+    .course-area-buy{display:flex;align-items:center;gap:14px}
+    .course-area-price{font-family:var(--display);font-size:1.5rem;font-weight:900;letter-spacing:-.03em}
+    .course-area-soon{color:var(--coral);font-size:.76rem;font-weight:850;letter-spacing:.08em;text-transform:uppercase;border:1px solid rgba(255,112,67,.45);border-radius:999px;padding:8px 13px}
+    .soon-notify{display:flex;gap:10px;flex-wrap:wrap}
+    .soon-notify input{flex:1;min-width:210px;background:rgba(14,10,31,.68);border:1px solid rgba(182,108,255,.42);border-radius:999px;padding:14px 20px;color:var(--text);font:inherit;font-size:.95rem}
+    .soon-notify input::placeholder{color:var(--faint)}
+    .soon-notify input:focus{outline:3px solid rgba(255,112,67,.6);outline-offset:2px;border-color:rgba(182,108,255,.75)}
+    .soon-note{color:var(--faint);font-size:.85rem;margin-top:14px}
+    .soon-visual{position:relative;z-index:1;align-self:center;border:1px solid rgba(182,108,255,.3);border-radius:20px;background:rgba(14,10,31,.5);padding:20px}
+    .soon-visual .telemetry-head{margin-bottom:6px}
+    .soon-visual .bars-chart{height:92px;margin-top:12px}
+    .soon-visual .spark-wrap{margin-top:16px;border-top:1px solid rgba(182,108,255,.16);padding-top:14px}
+
+    @media(max-width:1080px){
+      .fp-donut{right:-8px}.fp-alert{left:-4px}
+      .soon-card{grid-template-columns:1fr}
+    }
+    @media(max-width:760px){
+      .dash-meta-card .pedidos-main b{font-size:1.35rem}
+      .fp-donut{position:relative;right:auto;top:auto;margin:14px 0 0}
+      .fp-alert{left:0;bottom:-20px;font-size:.76rem;padding:11px 13px}
+      .holo-rings{width:220px;height:220px;top:-30px;right:-10px}
+      .holo-rings::after{inset:30px}
+      .telemetry-grid,.telemetry-band .telemetry-grid{grid-template-columns:1fr}
+      .soon-card{padding:26px}
+      .soon-notify .btn{width:100%}
+    }
+    @media(prefers-reduced-motion:reduce){
+      .stream,.stream-h,.bg-scan,.bg-persp,.bg-nodes,.bg-grid,.cover::before,.kpi::after,.telemetry::before,.soon-card::before,.package-card.featured::before,.holo-rings::before,.holo-rings::after,.float-panel,.fp-alert i,.live-dot,.eq i,.mini-bars i,.bars-chart i,.circuit-divider::before{animation:none!important}
+      .bar,html.js .bar,html.js .in .bar{animation:none!important;transform:none}
+      .line-path,.spark-path{animation:none!important;stroke-dashoffset:0}
+      .ring svg,.ring svg circle:last-child,.arc-fp,.arc-oee,.arc-ab,.arc-band{animation:none!important}
+      .circuit-divider::before{left:50%}
+    }
+  
+    /* ===== Toque (hover:none): destaque ao entrar em vista + feedback de toque (efeitos-mobile) ===== */
+    @media (hover:none) and (prefers-reduced-motion:no-preference){
+      html.js .book-card.reveal,html.js .package-card.reveal,html.js .channel-card.reveal{transition:opacity .8s cubic-bezier(.22,.8,.3,1),transform .8s cubic-bezier(.22,.8,.3,1),border-color .6s ease,box-shadow .6s ease}
+      html.js .book-card.reveal.in{transform:translateY(-7px);border-color:rgba(182,108,255,.65);box-shadow:0 30px 64px rgba(0,0,0,.35),0 0 44px rgba(139,61,255,.28)}
+      html.js .book-card.featured-book.reveal.in{border-color:rgba(255,112,67,.85);box-shadow:0 30px 64px rgba(0,0,0,.35),0 0 44px rgba(255,112,67,.25)}
+      html.js .book-card.reveal.in .cover-shine{background-position:-40% 0}
+      html.js .package-card.reveal.in{transform:translateY(-6px);border-color:rgba(182,108,255,.6);box-shadow:0 26px 56px rgba(0,0,0,.32),0 0 40px rgba(139,61,255,.22)}
+      html.js .package-card.featured.reveal.in{transform:translateY(-6px);border-color:rgba(182,108,255,.6);box-shadow:0 32px 70px rgba(139,61,255,.3),0 0 64px rgba(255,112,67,.2)}
+      html.js .channel-card.reveal.in{border-color:rgba(182,108,255,.6);box-shadow:0 24px 54px rgba(0,0,0,.3),0 0 44px rgba(139,61,255,.2)}
+      .btn:active{transform:translateY(-2px)}
+      .kpi:active{border-color:rgba(182,108,255,.6);box-shadow:0 0 26px rgba(139,61,255,.25);transform:translateY(-2px)}
+      .proof:active{border-color:rgba(182,108,255,.6);box-shadow:0 10px 30px rgba(139,61,255,.22);transform:translateY(-3px)}
+      .value-card:active{transform:translateY(-4px);border-color:rgba(182,108,255,.6);box-shadow:0 20px 40px rgba(0,0,0,.3),0 0 30px rgba(139,61,255,.18)}
+      .series:active{border-color:rgba(182,108,255,.55);transform:translateX(4px)}
+      .contact-item:active{border-color:rgba(182,108,255,.65);box-shadow:0 0 26px rgba(139,61,255,.25);transform:translateY(-2px)}
+      .principle:active{border-top-color:var(--violet);transform:translateY(-3px)}
+    }
+</style>
+</head>
+<body>
+  <div class="bg-fx" aria-hidden="true">
+    <span class="orb orb-a"></span>
+    <span class="orb orb-b"></span>
+    <span class="orb orb-c"></span>
+    <canvas id="net"></canvas>
+    <div class="bg-grid"></div>
+    <div class="bg-persp"></div>
+    <div class="bg-nodes"></div>
+    <span class="stream s1"></span>
+    <span class="stream s2"></span>
+    <span class="stream s3"></span>
+    <span class="stream s4 coral"></span>
+    <span class="stream s5"></span>
+    <span class="stream s6"></span>
+    <span class="stream-h h1"></span>
+    <span class="stream-h h2"></span>
+    <div class="bg-scan"></div>
+  </div>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Datalume Decision — início">
+        <img src="assets/logo-datalume-alpha.png" alt="Datalume Decision">
+      </a>
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#ebooks">E-books</a>
+        <a href="#pacotes">Pacotes</a>
+        <a href="#em-breve">Em breve</a>
+        <a href="#aulas">Aulas</a>
+        <a href="#parcerias">Parcerias</a>
+        <a class="nav-cta" href="#contato">Contato</a>
+      </nav>
+      <div class="social-row" aria-label="Redes sociais da Datalume Decision">
+        <a class="social-btn" href="https://www.instagram.com/datalumedecision/" target="_blank" rel="noopener" aria-label="Instagram da Datalume Decision"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37a4 4 0 1 1-7.914 1.174A4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+        <a class="social-btn" href="https://youtube.com/@datalumedecision" target="_blank" rel="noopener" aria-label="YouTube da Datalume Decision"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48" fill="currentColor" stroke="none"/></svg></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <div class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="reveal in">
+          <span class="eyebrow">Power BI • IA aplicada • Gestão</span>
+          <h1>Transformamos <span class="gradient">dados em</span> <span class="gradient">decisões.</span></h1>
+          <p class="hero-lead">A Datalume Decision produz <strong>aulas, e-books e conteúdo prático</strong> para quem precisa enxergar vendas, finanças, logística e produção com clareza — sem depender de planilhas soltas, relatórios atrasados ou achismo.</p>
+          <div class="hero-actions">
+            <a class="btn btn-coral" href="#ebooks">Conhecer os e-books</a>
+            <a class="btn btn-ghost" href="https://youtube.com/@datalumedecision" target="_blank" rel="noopener">Assistir às aulas gratuitas</a>
+          </div>
+          <div class="proof-row" aria-label="Frentes públicas da Datalume">
+            <div class="proof"><b>Toda quarta, às 20h</b><span>Aula nova no canal do YouTube.</span></div>
+            <div class="proof"><b>Conteúdo diário</b><span>Novidades de Power BI e IA no Instagram.</span></div>
+            <div class="proof"><b>5 áreas de gestão</b><span>Materiais para aprender e aplicar.</span></div>
+          </div>
+        </div>
+
+        <div class="dashboard-shell reveal in d1" aria-label="Representação visual de um painel de gestão">
+          <div class="holo-rings" aria-hidden="true"></div>
+          <div class="float-panel fp-alert" aria-hidden="true"><i></i>Desvio acima da meta detectado<span class="demo-tag" style="margin:0">Ilustrativo</span></div>
+          <div class="dashboard">
+            <div class="dash-top">
+              <img src="assets/logo-datalume-alpha.png" alt="Datalume Decision">
+              <span class="live-pill">Visão executiva</span>
+            </div>
+            <div class="dash-title">Um painel para enxergar o negócio</div>
+            <div class="dash-sub">Indicadores conectados à decisão, não apenas ao relatório.</div>
+            <div class="kpi-grid">
+              <div class="kpi"><small>Comercial</small><strong>Funil e margem</strong><span>Receita, conversão e rentabilidade na mesma leitura.</span></div>
+              <div class="kpi"><small>Financeiro</small><strong>Resultado e caixa</strong><span>DRE, liquidez e desvios acompanhados com rotina.</span></div>
+              <div class="kpi"><small>Logística</small><strong>Serviço e custo</strong><span>OTIF, lead time e fretes sob controle.</span></div>
+              <div class="kpi"><small>Produção</small><strong>OEE e perdas</strong><span>Paradas, refugo e gargalos visíveis por etapa.</span></div>
+            </div>
+            <div class="dash-charts">
+              <div class="chart">
+                <div class="chart-head"><b>Evolução acompanhada</b><span>leitura contínua</span></div>
+                <svg viewBox="0 0 300 110" role="img" aria-label="Gráfico de linha em evolução crescente">
+                  <defs>
+                    <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+                      <stop offset="0" stop-color="#8B3DFF"/>
+                      <stop offset="1" stop-color="#B66CFF"/>
+                    </linearGradient>
+                    <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0" stop-color="#8B3DFF" stop-opacity=".38"/>
+                      <stop offset="1" stop-color="#8B3DFF" stop-opacity="0"/>
+                    </linearGradient>
+                  </defs>
+                  <g stroke="rgba(182,108,255,.16)" stroke-width="1">
+                    <line x1="8" y1="28" x2="292" y2="28"/>
+                    <line x1="8" y1="58" x2="292" y2="58"/>
+                    <line x1="8" y1="88" x2="292" y2="88"/>
+                  </g>
+                  <path d="M8,86 C48,78 66,60 104,62 C142,64 158,44 196,38 C234,32 258,22 292,12 L292,104 L8,104 Z" fill="url(#areaGrad)"/>
+                  <path class="line-path" d="M8,86 C48,78 66,60 104,62 C142,64 158,44 196,38 C234,32 258,22 292,12" fill="none" stroke="url(#lineGrad)" stroke-width="3" stroke-linecap="round"/>
+                  <g fill="#0E0A1F" stroke="#B66CFF" stroke-width="2.5">
+                    <circle cx="104" cy="62" r="4.5"/>
+                    <circle cx="196" cy="38" r="4.5"/>
+                    <circle cx="292" cy="12" r="4.5"/>
+                  </g>
+                </svg>
+                <div class="bars" aria-hidden="true"><span class="bar"></span><span class="bar"></span><span class="bar"></span><span class="bar"></span><span class="bar"></span><span class="bar"></span><span class="bar"></span></div>
+              </div>
+              <div class="chart">
+                <div class="chart-head"><b>Meta do período</b><span>visão única</span></div>
+                <div class="ring-wrap">
+                  <div class="ring" role="img" aria-label="Anel de progresso do painel">
+                    <svg viewBox="0 0 104 104" width="104" height="104">
+                      <circle cx="52" cy="52" r="44" fill="none" stroke="rgba(182,108,255,.18)" stroke-width="10"/>
+                      <circle cx="52" cy="52" r="44" fill="none" stroke="url(#lineGrad)" stroke-width="10" stroke-linecap="round" stroke-dasharray="276.5" stroke-dashoffset="68"/>
+                    </svg>
+                    <b>BI</b>
+                  </div>
+                  <span class="ring-label">Indicadores conectados<br>em um só painel</span>
+                </div>
+              </div>
+            </div>
+            <div class="dash-meta-row">
+              <div class="dash-meta-card">
+                <div class="pedidos-main">
+                  <small>Pedidos no mês</small>
+                  <b class="count" data-count="1284">1.284</b>
+                  <svg class="spark" viewBox="0 0 108 30" width="108" height="30"><polyline class="spark-path" pathLength="100" points="0,24 18,18 36,20 54,12 72,14 90,7 108,9"/></svg>
+                  <span class="demo-tag">Painel ilustrativo</span>
+                </div>
+              </div>
+              <div class="dash-meta-card">
+                <div class="fd-ring">
+                  <svg viewBox="0 0 64 64" width="72" height="72">
+                    <circle cx="32" cy="32" r="26" fill="none" stroke="rgba(182,108,255,.18)" stroke-width="8"/>
+                    <circle class="arc-oee" cx="32" cy="32" r="26" fill="none" stroke="#B66CFF" stroke-width="8" stroke-linecap="round" stroke-dasharray="163.4" stroke-dashoffset="36"/>
+                  </svg>
+                  <b class="count" data-count="78" data-suffix="%">78%</b>
+                </div>
+                <div><small>Eficiência da linha (OEE)</small><span class="meta-txt">Paradas, refugo e gargalos visíveis por etapa.</span><span class="demo-tag">Ilustrativo</span></div>
+              </div>
+              <div class="dash-meta-card">
+                <div class="fd-ring">
+                  <svg viewBox="0 0 64 64" width="72" height="72">
+                    <circle cx="32" cy="32" r="26" fill="none" stroke="rgba(182,108,255,.18)" stroke-width="8"/>
+                    <circle class="arc-fp" cx="32" cy="32" r="26" fill="none" stroke="#B66CFF" stroke-width="8" stroke-linecap="round" stroke-dasharray="163.4" stroke-dashoffset="21"/>
+                  </svg>
+                  <b class="count" data-count="87" data-suffix="%">87%</b>
+                </div>
+                <div><small>Meta do período</small><span class="meta-txt">acompanhada em tempo real</span><span class="demo-tag">Ilustrativo</span></div>
+              </div>
+            </div>
+            <div class="dash-foot"><span>Power BI</span><span>DAX</span><span>Modelagem</span><span>IA aplicada</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="about" id="sobre">
+      <div class="container about-grid">
+        <aside class="founder-card reveal" aria-label="Apresentação do fundador">
+          <figure class="founder-photo">
+            <img src="https://charlesdanielll.github.io/datalumedecision/assets/founder-charles-daniel.jpg" alt="Charles Daniel, fundador da Datalume Decision" loading="lazy">
+            <figcaption>Fundador</figcaption>
+          </figure>
+          <h3>Charles Daniel</h3>
+          <div class="founder-role">Fundador da Datalume Decision</div>
+          <p>Após mais de 15 anos atuando em logística, percebi que os dados só geram valor quando ajudam a transformar problemas em decisões. Foi dessa experiência, unindo conhecimento operacional, gestão e tecnologia, que nasceu a <strong>Datalume Decision</strong>: uma empresa criada para transformar dados complexos em clareza, estratégia e resultados para as operações.</p>
+          <p>Mais do que criar dashboards, revelamos as respostas escondidas nos dados para mostrar onde estão as oportunidades, quais decisões precisam ser tomadas e como transformar informação em resultado.</p>
+          <p>Criador dos conteúdos, aulas e materiais da Datalume. O trabalho dele é traduzir Power BI e inteligência artificial para a rotina de quem decide.</p>
+          <div class="founder-links">
+            <a class="btn btn-ghost btn-small" href="https://www.instagram.com/datalumedecision/" target="_blank" rel="noopener">Instagram</a>
+          </div>
+        </aside>
+
+        <div class="about-copy reveal d1">
+          <span class="section-kicker">Sobre a Datalume</span>
+          <h2>Conteúdo feito a partir do <em>processo</em>, não de promessas soltas.</h2>
+          <p>A Datalume Decision nasceu para aproximar <strong>dados, gestão e tecnologia</strong> de profissionais e empresas que precisam decidir melhor. Aqui, dashboard não é enfeite: é uma ferramenta para enxergar o que está acontecendo, encontrar a causa e agir.</p>
+          <p>No Instagram, a Datalume acompanha as novidades de Power BI e IA aplicada. No YouTube, as aulas mostram o processo na tela, com o caminho, os detalhes e o contexto que uma chamada curta não comporta. Os e-books organizam esse conhecimento por área, para consulta e aplicação no trabalho.</p>
+          <div class="principles">
+            <div class="principle"><b>Processo visível</b><span>Mostrar onde clicar, como montar e como validar.</span></div>
+            <div class="principle"><b>Linguagem de gestão</b><span>Indicador bom é o que ajuda alguém a decidir.</span></div>
+            <div class="principle"><b>Material aplicável</b><span>Conteúdo organizado por área e por problema real.</span></div>
+          </div>
+          <div class="telemetry reveal" aria-hidden="true">
+            <div class="telemetry-head"><span class="live-dot"></span> Leitura contínua · painel ilustrativo</div>
+            <div class="telemetry-grid">
+              <div class="tele-item">
+                <small>Vendas</small>
+                <svg viewBox="0 0 112 38" width="100%" height="38" preserveAspectRatio="none"><polyline class="spark-path" pathLength="100" points="0,32 16,26 32,28 48,20 64,22 80,14 96,16 112,8"/></svg>
+                <span class="demo-tag">Evolução · ilustrativo</span>
+              </div>
+              <div class="tele-item">
+                <small>OTIF</small>
+                <div class="mini-bars"><i style="height:55%"></i><i style="height:70%"></i><i style="height:62%"></i><i style="height:80%"></i><i style="height:74%"></i><i style="height:90%"></i></div>
+                <span class="demo-tag">Entregas no prazo · ilustrativo</span>
+              </div>
+              <div class="tele-item">
+                <small>Meta</small>
+                <div class="tele-donut">
+                  <div class="fd-ring">
+                    <svg viewBox="0 0 56 56" width="56" height="56">
+                      <circle cx="28" cy="28" r="23" fill="none" stroke="rgba(182,108,255,.18)" stroke-width="7"/>
+                      <circle class="arc-ab" cx="28" cy="28" r="23" fill="none" stroke="#B66CFF" stroke-width="7" stroke-linecap="round" stroke-dasharray="144.5" stroke-dashoffset="14"/>
+                    </svg>
+                    <b class="count" data-count="92" data-suffix="%">92%</b>
+                  </div>
+                  <span class="demo-tag" style="margin:0">Do período<br>ilustrativo</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container mission-values">
+        <div class="mission-block reveal">
+          <span class="section-kicker">Nossa missão</span>
+          <p class="mission-text">Transformar dados em decisões claras e estratégicas, conectando tecnologia, conhecimento operacional e gestão para gerar eficiência, reduzir desperdícios e impulsionar resultados sustentáveis.</p>
+        </div>
+
+        <div class="values-block reveal d1">
+          <span class="section-kicker">Nossos valores</span>
+          <h3>Princípios que Guiam Nossas Soluções e Parcerias</h3>
+          <p class="values-intro">O DNA que fundamenta cada algoritmo, relatório e decisão construída para nossos clientes.</p>
+          <div class="values-grid">
+            <div class="value-card"><b>Foco no resultado</b><span>Transformamos análises em ações que geram impacto real para o negócio.</span><em>Impacto &amp; ROI</em></div>
+            <div class="value-card"><b>Conhecimento operacional</b><span>Entendemos a realidade das operações antes de propor soluções.</span><em>Chão de Fábrica &amp; Supply</em></div>
+            <div class="value-card"><b>Decisões baseadas em dados</b><span>Utilizamos informações confiáveis para reduzir incertezas e orientar escolhas melhores.</span><em>Data-Driven Decision</em></div>
+            <div class="value-card"><b>Clareza e simplicidade</b><span>Tornamos dados complexos fáceis de compreender e utilizar.</span><em>Luz &amp; Compreensão</em></div>
+            <div class="value-card"><b>Proximidade com o cliente</b><span>Construímos soluções alinhadas aos desafios e objetivos de cada empresa.</span><em>Parceria Estratégica</em></div>
+            <div class="value-card"><b>Melhoria contínua</b><span>Buscamos constantemente formas mais eficientes, inteligentes e sustentáveis de fazer melhor.</span><em>Evolução Constante</em></div>
+            <div class="value-card"><b>Ética e transparência</b><span>Trabalhamos com responsabilidade, confiança e clareza em todas as relações.</span><em>Confiança &amp; Integridade</em></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="circuit-divider" aria-hidden="true"></div>
+    <section id="propaganda" style="padding:64px 0 8px"><div class="container" style="text-align:center"><span class="section-kicker">Propaganda Datalume</span><h2 style="font-size:clamp(28px,4vw,40px);margin:10px 0 6px">Assista à propaganda da Datalume Decision</h2><p style="color:rgba(245,245,247,.72);margin:0 0 18px">Um resumo em vídeo do que a Datalume faz com dados, Power BI e IA aplicada.</p><a href="https://youtube.com/shorts/UBI-VOTKmGg" target="_blank" rel="noopener"><img src="assets/propaganda-v3-cover.jpg" alt="Capa da propaganda Datalume Decision" style="width:100%;max-width:340px;height:auto;border-radius:20px;margin:0 auto 16px"></a><div style="max-width:340px;margin:0 auto;aspect-ratio:9/16"><iframe src="https://www.youtube.com/embed/UBI-VOTKmGg" title="Propaganda Datalume Decision" style="width:100%;height:100%;border:0;border-radius:20px" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div></div></section><section id="ebooks">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-kicker">Biblioteca Datalume</span>
+            <h2>Escolha pela área que você precisa <em>enxergar melhor</em>.</h2>
+          </div>
+          <p>Cada e-book tem um guia público com o conteúdo detalhado. Leia antes de comprar e escolha o material certo para o seu momento.</p>
+        </div>
+
+        <div class="telemetry telemetry-band reveal" aria-hidden="true">
+          <div class="telemetry-head"><span class="live-dot"></span> Sala de comando · visual ilustrativo de dashboard</div>
+          <div class="telemetry-grid">
+            <div class="tele-item">
+              <small>Vendas por mês</small>
+              <div class="bars-chart"><i style="height:34%"></i><i style="height:48%"></i><i style="height:40%"></i><i style="height:58%"></i><i style="height:50%"></i><i style="height:66%"></i><i style="height:60%"></i><i style="height:74%"></i><i style="height:68%"></i><i style="height:84%"></i><i style="height:78%"></i><i style="height:92%"></i></div>
+              <span class="demo-tag">Ilustrativo</span>
+            </div>
+            <div class="tele-item">
+              <small>Evolução do período</small>
+              <svg viewBox="0 0 192 66" width="100%" height="66" preserveAspectRatio="none"><polyline class="spark-path" pathLength="100" points="0,58 24,50 48,52 72,40 96,42 120,30 144,32 168,20 192,10"/></svg>
+              <span class="demo-tag">Ilustrativo</span>
+            </div>
+            <div class="tele-item">
+              <small>Meta do período</small>
+              <div class="tele-donut band-donut">
+                <div class="fd-ring">
+                  <svg viewBox="0 0 84 84" width="84" height="84">
+                    <circle cx="42" cy="42" r="34" fill="none" stroke="rgba(182,108,255,.18)" stroke-width="9"/>
+                    <circle class="arc-band" cx="42" cy="42" r="34" fill="none" stroke="#B66CFF" stroke-width="9" stroke-linecap="round" stroke-dasharray="213.6" stroke-dashoffset="51"/>
+                  </svg>
+                  <b class="count" data-count="76" data-suffix="%">76%</b>
+                </div>
+                <span class="demo-tag" style="margin:0">Ilustrativo</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="books-grid">
+          <article class="book-card featured-book reveal">
+            <div class="cover">
+              <span class="cover-shine" aria-hidden="true"></span>
+              <div class="cover-top"><img src="assets/logo-datalume-alpha.png" alt="Datalume Decision"><span class="area">Fundamentos</span></div>
+              <img src="assets/capa-desvendando-v2.png" alt="Capa do e-book Desvendando o Power BI" style="width:100%;height:auto;border-radius:14px;margin-bottom:14px;position:relative;z-index:1"><h3>Desvendando o Power BI</h3>
+              <p>Do zero ao profissional: transforme dados em decisões.</p>
+            </div>
+            <div class="book-body">
+              <p>A trilha completa para sair das planilhas isoladas e construir uma visão analítica moderna, interativa e organizada.</p>
+              <ul>
+                <li>Ecossistema BI: Desktop, Service e Mobile</li>
+                <li>Conexão de fontes e tratamento no Power Query</li>
+                <li>Modelagem estrela, dashboards e KPIs</li>
+                <li>Publicação, governança e Row-Level Security</li>
+              </ul>
+              <div class="format">E-book em PDF • Acesso pela área de membros da Kiwify</div>
+              <div class="price-row">
+                <div class="price"><small>Preço atual</small><span class="current">R$ 19,90</span></div>
+                <span class="launch">Acesso imediato</span>
+              </div>
+              <div class="book-actions">
+                <a class="btn btn-coral btn-small" href="https://pay.kiwify.com.br/dRBU2mv" target="_blank" rel="noopener">Comprar agora</a>
+                <a class="btn btn-ghost btn-guide" href="assets/guias/guia-desvendando.pdf" target="_blank" rel="noopener">Ver guia</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card reveal d1">
+            <div class="cover">
+              <span class="cover-shine" aria-hidden="true"></span>
+              <div class="cover-top"><img src="assets/logo-datalume-alpha.png" alt="Datalume Decision"><span class="area">Comercial</span></div>
+              <img src="assets/capa-comercial-v2.png" alt="Capa do e-book Power BI Comercial" style="width:100%;height:auto;border-radius:14px;margin-bottom:14px;position:relative;z-index:1"><h3>Power BI Comercial</h3>
+              <p>Vendas, clientes e performance em uma única visão.</p>
+            </div>
+            <div class="book-body">
+              <p>Dashboards para acompanhar receita, funil, clientes e rentabilidade sem confundir volume de vendas com resultado.</p>
+              <ul>
+                <li>Funil comercial, pipeline e win rate</li>
+                <li>Ticket médio, crescimento e cortes por canal</li>
+                <li>LTV, churn, recorrência e Curva ABC</li>
+                <li>Margem, metas, gaps e performance da equipe</li>
+              </ul>
+              <div class="format">E-book em PDF • Acesso pela área de membros da Kiwify</div>
+              <div class="price-row">
+                <div class="price"><small>Preço atual</small><span class="current">R$ 19,90</span></div>
+                <span class="launch">Acesso imediato</span>
+              </div>
+              <div class="book-actions">
+                <a class="btn btn-coral btn-small" href="https://pay.kiwify.com.br/G9BjFMg" target="_blank" rel="noopener">Comprar agora</a>
+                <a class="btn btn-ghost btn-guide" href="assets/guias/guia-comercial.pdf" target="_blank" rel="noopener">Ver guia</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card reveal d2">
+            <div class="cover">
+              <span class="cover-shine" aria-hidden="true"></span>
+              <div class="cover-top"><img src="assets/logo-datalume-alpha.png" alt="Datalume Decision"><span class="area">Logística</span></div>
+              <img src="assets/capa-logistico-v2.png" alt="Capa do e-book Power BI Logístico" style="width:100%;height:auto;border-radius:14px;margin-bottom:14px;position:relative;z-index:1"><h3>Power BI Logístico</h3>
+              <p>Custos, prazos e gargalos em um único painel.</p>
+            </div>
+            <div class="book-body">
+              <p>Inteligência operacional para acompanhar nível de serviço, transportes, armazenagem e custos logísticos por etapa.</p>
+              <ul>
+                <li>OTIF, SLA, Fill Rate e backlog de pedidos</li>
+                <li>Frete, ocupação veicular e transportadoras</li>
+                <li>Lead time decomposto e gargalos pelo P95</li>
+                <li>Estoque, picking, docas e custos por rota</li>
+              </ul>
+              <div class="format">E-book em PDF • Acesso pela área de membros da Kiwify</div>
+              <div class="price-row">
+                <div class="price"><small>Preço atual</small><span class="current">R$ 19,90</span></div>
+                <span class="launch">Acesso imediato</span>
+              </div>
+              <div class="book-actions">
+                <a class="btn btn-coral btn-small" href="https://pay.kiwify.com.br/qRav35E" target="_blank" rel="noopener">Comprar agora</a>
+                <a class="btn btn-ghost btn-guide" href="assets/guias/guia-logistico.pdf" target="_blank" rel="noopener">Ver guia</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card reveal">
+            <div class="cover">
+              <span class="cover-shine" aria-hidden="true"></span>
+              <div class="cover-top"><img src="assets/logo-datalume-alpha.png" alt="Datalume Decision"><span class="area">Produção</span></div>
+              <img src="assets/capa-producao-v2.png" alt="Capa do e-book Power BI na Produção" style="width:100%;height:auto;border-radius:14px;margin-bottom:14px;position:relative;z-index:1"><h3>Power BI na Produção</h3>
+              <p>OEE, paradas e perdas sob controle.</p>
+            </div>
+            <div class="book-body">
+              <p>Visibilidade industrial para transformar eventos do chão de fábrica em prioridades de melhoria contínua.</p>
+              <ul>
+                <li>OEE por fábrica, linha e equipamento</li>
+                <li>Pareto de paradas e causas de downtime</li>
+                <li>Microparadas, refugo, yield e qualidade</li>
+                <li>Capacidade, gargalos e dados industriais</li>
+              </ul>
+              <div class="format">E-book em PDF • Acesso pela área de membros da Kiwify</div>
+              <div class="price-row">
+                <div class="price"><small>Preço atual</small><span class="current">R$ 19,90</span></div>
+                <span class="launch">Acesso imediato</span>
+              </div>
+              <div class="book-actions">
+                <a class="btn btn-coral btn-small" href="https://pay.kiwify.com.br/1j5Qpna" target="_blank" rel="noopener">Comprar agora</a>
+                <a class="btn btn-ghost btn-guide" href="assets/guias/guia-producao.pdf" target="_blank" rel="noopener">Ver guia</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card reveal d1">
+            <div class="cover">
+              <span class="cover-shine" aria-hidden="true"></span>
+              <div class="cover-top"><img src="assets/logo-datalume-alpha.png" alt="Datalume Decision"><span class="area">Financeiro</span></div>
+              <img src="assets/capa-financeiro-v2.png" alt="Capa do e-book Power BI Financeiro" style="width:100%;height:auto;border-radius:14px;margin-bottom:14px;position:relative;z-index:1"><h3>Power BI Financeiro</h3>
+              <p>Resultados, caixa e riscos integrados.</p>
+            </div>
+            <div class="book-body">
+              <p>Uma visão executiva para conectar orçamento, DRE, margem, liquidez, capital de giro e recebíveis.</p>
+              <ul>
+                <li>DRE gerencial, receitas e desvios orçamentários</li>
+                <li>Margem e EBITDA sem confundir lucro com caixa</li>
+                <li>Fluxo de caixa, PMP, PMR e ciclo financeiro</li>
+                <li>Aging, DSO, inadimplência e DAX financeiro</li>
+              </ul>
+              <div class="format">E-book em PDF • Acesso pela área de membros da Kiwify</div>
+              <div class="price-row">
+                <div class="price"><small>Preço atual</small><span class="current">R$ 19,90</span></div>
+                <span class="launch">Acesso imediato</span>
+              </div>
+              <div class="book-actions">
+                <a class="btn btn-coral btn-small" href="https://pay.kiwify.com.br/tbNIy8Y" target="_blank" rel="noopener">Comprar agora</a>
+                <a class="btn btn-ghost btn-guide" href="assets/guias/guia-financeiro.pdf" target="_blank" rel="noopener">Ver guia</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card reveal d2">
+            <div class="cover">
+              <span class="cover-shine" aria-hidden="true"></span>
+              <div class="cover-top"><img src="assets/logo-datalume-alpha.png" alt="Datalume Decision"><span class="area">Coleção</span></div>
+              <h3>Não sabe por onde começar?</h3>
+              <p>Compare um material avulso com os pacotes por área.</p>
+            </div>
+            <div class="book-body">
+              <p>Se a sua rotina atravessa mais de uma área, os pacotes reduzem o custo por e-book e mantêm a biblioteca conectada.</p>
+              <ul>
+                <li>Operações: Logístico + Produção</li>
+                <li>Gestão: Comercial + Financeiro</li>
+                <li>Completo: os cinco e-books da Datalume</li>
+                <li>Guias públicos para comparar o conteúdo</li>
+              </ul>
+              <div class="format">Pacotes disponíveis na próxima seção</div>
+              <div class="price-row">
+                <div class="price"><small>Pacotes a partir de</small><span class="current">R$ 35,00</span></div>
+                <span class="launch">Compare e economize</span>
+              </div>
+              <div class="book-actions">
+                <a class="btn btn-coral btn-small" href="#pacotes">Ver os pacotes</a>
+                <a class="btn btn-ghost btn-guide" href="#aulas">Ver aulas</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="circuit-divider" aria-hidden="true"></div>
+    <section class="packages" id="pacotes">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-kicker">Pacotes Datalume</span>
+            <h2>Mais de uma área? Leve a biblioteca <em>conectada</em>.</h2>
+          </div>
+          <p>Os pacotes foram montados por proximidade de uso: operação com operação, gestão comercial com gestão financeira e a coleção completa para quem quer tudo.</p>
+        </div>
+
+        <div class="package-grid">
+          <article class="package-card reveal">
+            <span class="section-kicker">Operação</span>
+            <h3>Pacote Operações</h3>
+            <p class="includes">Para acompanhar a operação de ponta a ponta: da fábrica à entrega.</p>
+            <ul>
+              <li>Power BI Logístico</li>
+              <li>Power BI na Produção</li>
+              <li>Acesso aos dois materiais na Kiwify</li>
+            </ul>
+            <div class="package-price">
+              <span class="current">R$ 35,00</span>
+              <span class="saving">R$ 4,80 a menos do que os dois e-books avulsos.</span>
+              <a class="btn btn-coral" href="https://pay.kiwify.com.br/dOAe2kH" target="_blank" rel="noopener">Comprar o Pacote Operações</a>
+            </div>
+          </article>
+
+          <article class="package-card reveal d1">
+            <span class="section-kicker">Gestão</span>
+            <h3>Pacote Gestão</h3>
+            <p class="includes">Para conectar performance comercial, margem, resultado e caixa.</p>
+            <ul>
+              <li>Power BI Comercial</li>
+              <li>Power BI Financeiro</li>
+              <li>Acesso aos dois materiais na Kiwify</li>
+            </ul>
+            <div class="package-price">
+              <span class="current">R$ 35,00</span>
+              <span class="saving">R$ 4,80 a menos do que os dois e-books avulsos.</span>
+              <a class="btn btn-coral" href="https://pay.kiwify.com.br/UMN8I1j" target="_blank" rel="noopener">Comprar o Pacote Gestão</a>
+            </div>
+          </article>
+
+          <article class="package-card featured reveal d2">
+            <span class="package-badge">Melhor custo-benefício</span>
+            <span class="section-kicker">Coleção completa</span>
+            <h3>Pacote Completo Datalume</h3>
+            <p class="includes">A biblioteca inteira para construir uma visão integrada da empresa.</p>
+            <ul>
+              <li>Desvendando o Power BI</li>
+              <li>Comercial, Logístico, Produção e Financeiro</li>
+              <li>Os cinco e-books em uma única compra</li>
+            </ul>
+            <div class="package-price">
+              <span class="current">R$ 49,99</span>
+              <span class="saving">R$ 49,51 a menos do que os cinco e-books avulsos.</span>
+              <a class="btn btn-coral" href="https://pay.kiwify.com.br/eZE8K8f" target="_blank" rel="noopener">Comprar o Pacote Completo</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!--  ==========  Templates  de  Power  BI  ==========  -->
+    <section  class="section  section-alt"  id="templates">
+      <div  class="container">
+        <div  class="section-head  reveal">  
+          <span  class="section-kicker">Novo  produto</span>
+          <h2  class="section-title">1.000  Templates  de  Power  BI</h2>
+          <p  class="section-sub">1.000  templates  prontos  em  13  áreas  e  71  subtemas.  Dashboards  completos  com  painel  de  filtros  interativo:  é  só  conectar  os  seus  próprios  dados.  Manual  incluso.</p>
+        </div>
+        <img src="assets/capa-templates.png" alt="Capa dos 1.000 Templates de Power BI" style="width:100%;height:auto;border-radius:20px;margin:26px 0 0"><img src="assets/folha-galeria-dashboards.png" alt="Galeria de dashboards dos Templates de Power BI" style="width:100%;height:auto;border-radius:20px;margin:26px 0"><div  class="course-area-buy">
+          <span  class="course-area-price">R$  79,99</span>
+          <a  class="btn  btn-coral  btn-small"  href="https://pay.kiwify.com.br/DT6ZIRf"  target="_blank"  rel="noopeno">Comprar  agora</a>
+        </div>
+      </div>
+    </section>
+    
+    <section id="em-breve">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-kicker">Cursos Datalume</span>
+            <h2>O próximo passo da Datalume: aulas <em>gravadas por área</em>.</h2>
+          </div>
+          <p>Além dos e-books e das aulas gratuitas de quarta no YouTube, as trilhas pagas por área aprofundam cada tema no seu próprio ritmo. As seis áreas já estão disponíveis.</p>
+        </div>
+
+        <article class="soon-card reveal">
+          <span class="soon-badge">Disponível · 6 áreas</span>
+          <div class="soon-main">
+            <span class="section-kicker">Curso em vídeo</span>
+            <h3>Aulas gravadas por área</h3>
+            <p>As aulas completas da Datalume, gravadas e organizadas por área de gestão: o mesmo formato das aulas gratuitas do YouTube — processo na tela, passo a passo e exemplos práticos — em trilhas pagas e aprofundadas, à venda na Kiwify. Um curso para cada área:</p>
+            <div class="course-areas">
+              <img src="assets/capa-logistica.png" alt="Capa do curso Power BI Logística" style="width:100%;height:auto;border-radius:16px"><div class="course-area">
+                <div class="course-area-info"><strong>Power BI Logístico</strong><span>Logística · Curso em vídeo</span></div>
+                <div class="course-area-buy"><span class="course-area-price">R$ 25,99</span><a class="btn btn-coral btn-small" href="https://pay.kiwify.com.br/iRSlEQi" target="_blank" rel="noopener">Comprar agora</a></div>
+              </div>
+              <img src="assets/capa-comercial.png" alt="Capa do curso Power BI Comercial" style="width:100%;height:auto;border-radius:16px"><div class="course-area">
+                <div class="course-area-info"><strong>Power BI Comercial</strong><span>Comercial · Curso em vídeo</span></div>
+                <div class="course-area-buy"><span class="course-area-price">R$ 25,99</span><a class="btn btn-coral btn-small" href="https://pay.kiwify.com.br/7nDcCkD" target="_blank" rel="noopener">Comprar agora</a></div>
+              </div>
+              <img src="assets/capa-financeiro.png" alt="Capa do curso Power BI Financeiro" style="width:100%;height:auto;border-radius:16px"><div class="course-area">
+                <div class="course-area-info"><strong>Power BI Financeiro</strong><span>Financeiro · Curso em vídeo</span></div>
+                <div class="course-area-buy"><span class="course-area-price">R$ 25,99</span><a class="btn btn-coral btn-small" href="https://pay.kiwify.com.br/Vvak1n3" target="_blank" rel="noopener">Comprar agora</a></div>
+              </div>
+              <img src="assets/capa-producao.png" alt="Capa do curso Power BI na Produção" style="width:100%;height:auto;border-radius:16px"><div class="course-area">
+                <div class="course-area-info"><strong>Power BI na Produção</strong><span>Produção · Curso em vídeo</span></div>
+                <div class="course-area-buy"><span class="course-area-price">R$ 25,99</span><a class="btn btn-coral btn-small" href="https://pay.kiwify.com.br/98jItRI" target="_blank" rel="noopener">Comprar agora</a></div>
+              </div>
+              <img src="assets/capa-gestao-pessoas.png" alt="Capa do curso Gestão de Pessoas" style="width:100%;height:auto;border-radius:16px"><div class="course-area">
+                <div class="course-area-info"><strong>Gestão de Pessoas</strong><span>Curso em vídeo</span></div>
+                <div class="course-area-buy"><span class="course-area-price">R$ 25,99</span><a class="btn btn-coral btn-small" href="https://pay.kiwify.com.br/Ajy4zrA" target="_blank" rel="noopener">Comprar agora</a></div>
+              </div>
+              <img src="assets/capa-power-bi-zero-avancado.png" alt="Capa do curso Power BI do Zero ao Avançado" style="width:100%;height:auto;border-radius:16px"><div class="course-area">
+                  <div class="course-area-info"><strong>Power BI do Zero ao Avançado</strong><span>Curso em vídeo · Do zero ao dashboard profissional: Power Query, modelagem, DAX, visuais, publicação, IA e projeto final.</span></div>
+                  <div class="course-area-buy"><span class="course-area-price">R$ 25,99
+      <a class="btn btn-coral btn-small" href="https://pay.kiwify.com.br/usTEUUT" target="_blank" rel="noopener">Comprar agora</a>        </div>
+            </div>
+            </div>
+            <div class="soon-notify" role="group" aria-label="Aviso de lançamento">
+                        <input type="email" placeholder="Seu melhor e-mail" aria-label="Seu melhor e-mail" autocomplete="email">
+              <button type="button" class="btn btn-coral">Quero ser avisado</button>
+            </div>
+              </div>
+              <p class="soon-note">Os cursos de Logística, Comercial, Financeiro, Produção, Gestão de Pessoas e Power BI do Zero ao Avançado já estão disponíveis.</p>
+          </div>
+          <div class="soon-visual" aria-hidden="true">
+            <div class="telemetry-head"><span class="live-dot"></span> Em produção · painel ilustrativo</div>
+            <div class="bars-chart"><i style="height:38%"></i><i style="height:52%"></i><i style="height:44%"></i><i style="height:63%"></i><i style="height:57%"></i><i style="height:72%"></i><i style="height:66%"></i><i style="height:81%"></i><i style="height:76%"></i><i style="height:90%"></i></div>
+            <div class="spark-wrap">
+              <svg viewBox="0 0 192 54" width="100%" height="54" preserveAspectRatio="none"><polyline class="spark-path" pathLength="100" points="0,46 24,40 48,42 72,32 96,34 120,24 144,26 168,16 192,8"/></svg>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <div class="circuit-divider" aria-hidden="true"></div>
+    <section id="aulas">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-kicker">Aulas e vídeos</span>
+            <h2>Aprenda vendo o processo <em>acontecer</em>.</h2>
+          </div>
+          <p>O YouTube guarda as aulas completas. O Instagram acompanha o que muda em Power BI e IA, com novidades e aplicações para o dia a dia.</p>
+        </div>
+
+        <div class="channels-grid">
+          <article class="channel-card reveal">
+            <span class="section-kicker">YouTube • Canal educativo</span>
+            <h3>Aula nova toda quarta, às 20h.</h3>
+            <p>As aulas mostram o caminho na tela: onde entrar, como montar, quais detalhes importam e como adaptar o processo à sua realidade. É o espaço para aprender com calma, pausar, voltar e executar junto.</p>
+            <div class="schedule">
+              <span>Quartas • 20h</span>
+              <span>Power BI na prática</span>
+              <span>IA aplicada à gestão</span>
+            </div>
+            <div class="live-strip" aria-hidden="true">
+              <div class="eq"><i></i><i></i><i></i><i></i><i></i></div>
+              <div><b>Ao vivo toda quarta, às 20h</b><span>Entre no canal e ative o lembrete da próxima aula.</span></div>
+            </div>
+            <a class="btn btn-coral" href="https://youtube.com/@datalumedecision" target="_blank" rel="noopener">Ir para o canal no YouTube</a>
+          </article>
+
+          <article class="channel-card reveal d1">
+            <span class="section-kicker">Instagram • @datalumedecision</span>
+            <h3>O que muda, explicado de forma prática.</h3>
+            <p>No Instagram, a Datalume publica novidades, análises e aplicações de Power BI e inteligência artificial para gestão e negócios.</p>
+            <div class="series-list">
+              <div class="series"><b>Novidades com contexto</b><span>O que foi lançado e por que isso importa.</span></div>
+              <div class="series"><b>Do post para a aula</b><span>Temas que pedem profundidade continuam no YouTube.</span></div>
+            </div>
+            <a class="btn btn-ghost" href="https://www.instagram.com/datalumedecision/" target="_blank" rel="noopener">Seguir a Datalume no Instagram</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="circuit-divider" aria-hidden="true"></div>
+    <section id="parcerias" aria-labelledby="parcerias-title">
+      <div class="container">
+        <div class="partners-panel reveal">
+          <div>
+            <span class="section-kicker">Parcerias e collabs</span>
+            <h2 id="parcerias-title">Espaço aberto para construir junto.</h2>
+            <p>A Datalume está preparando uma área para parceiros, criadores e empresas que trabalham com dados, tecnologia, educação e gestão. As primeiras collabs serão anunciadas aqui.</p>
+            <div class="partner-slots" aria-label="Espaços reservados para futuros parceiros">
+              <span>Parceiros em breve</span>
+              <span>Collabs de conteúdo</span>
+              <span>Projetos educacionais</span>
+            </div>
+          </div>
+          <div class="partner-thanks" id="parceria-obrigado" hidden>
+            <b>Recebido!</b> Sua proposta foi enviada para a equipe Datalume. Obrigado pelo contato — responderemos em breve.
+          </div>
+          <form class="partner-form" action="https://formsubmit.co/datalumedecision@outlook.com" method="POST">
+            <input type="hidden" name="_subject" value="Nova proposta de parceria — site Datalume">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_captcha" value="true">
+            <input type="hidden" name="_next" value="https://charlesdanielll.github.io/datalumedecision/?parceria=enviada#parcerias">
+            <div class="field">
+              <label for="parceria-nome">Nome</label>
+              <input id="parceria-nome" name="Nome" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="parceria-empresa">Empresa</label>
+              <input id="parceria-empresa" name="Empresa" type="text" autocomplete="organization">
+            </div>
+            <div class="field">
+              <label for="parceria-email">E-mail</label>
+              <input id="parceria-email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="parceria-tipo">Tipo de parceria</label>
+              <select id="parceria-tipo" name="Tipo de parceria" required>
+                <option value="" selected disabled>Selecione…</option>
+                <option>Collab de conteúdo</option>
+                <option>Parceria comercial</option>
+                <option>Divulgação/patrocínio</option>
+                <option>Outro</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label for="parceria-mensagem">Mensagem</label>
+              <textarea id="parceria-mensagem" name="Mensagem" required placeholder="Conte sua ideia de parceria: objetivo, formato e prazos."></textarea>
+            </div>
+            <button class="btn btn-coral" type="submit">Enviar proposta de parceria</button>
+            <p class="partner-mail-note">Prefere e-mail? Escreva para <a href="mailto:datalumedecision@outlook.com">datalumedecision@outlook.com</a></p>
+          </form>
+          <script>
+            (function(){
+              try {
+                if (new URLSearchParams(window.location.search).get('parceria') === 'enviada') {
+                  var box = document.getElementById('parceria-obrigado');
+                  if (box) { box.hidden = false; box.scrollIntoView({block:'center'}); }
+                }
+              } catch (e) {}
+            })();
+          </script>
+        </div>
+      </div>
+    </section>
+
+    <div class="circuit-divider" aria-hidden="true"></div>
+    <section class="contact" id="contato">
+      <div class="container">
+        <div class="contact-panel reveal">
+          <div>
+            <span class="section-kicker">Contato</span>
+            <h2>Fale com a Datalume.</h2>
+            <p>Para dúvidas sobre os materiais, parcerias ou collabs, envie um e-mail. Para acompanhar as aulas e as novidades, siga os canais oficiais.</p>
+            <div class="contact-actions">
+              <a class="btn btn-coral" href="mailto:datalumedecision@outlook.com">Enviar e-mail</a>
+              <a class="btn btn-ghost" href="#ebooks">Ver os e-books</a>
+            </div>
+          </div>
+          <div class="contact-list">
+            <a class="contact-item" href="mailto:datalumedecision@outlook.com"><small>E-mail</small><b>datalumedecision@outlook.com</b></a>
+            <a class="contact-item" href="https://www.instagram.com/datalumedecision/" target="_blank" rel="noopener"><small>Instagram</small><b>@datalumedecision</b></a>
+            <a class="contact-item" href="https://youtube.com/@datalumedecision" target="_blank" rel="noopener"><small>YouTube</small><b>@datalumedecision</b></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="assets/logo-datalume-alpha.png" alt="Datalume Decision">
+          <p>Power BI, IA aplicada e materiais práticos para transformar dados em decisões de gestão.</p>
+          <div class="social-row footer-social" aria-label="Redes sociais da Datalume Decision">
+            <a class="social-btn" href="https://www.instagram.com/datalumedecision/" target="_blank" rel="noopener" aria-label="Instagram da Datalume Decision"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37a4 4 0 1 1-7.914 1.174A4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+            <a class="social-btn" href="https://youtube.com/@datalumedecision" target="_blank" rel="noopener" aria-label="YouTube da Datalume Decision"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48" fill="currentColor" stroke="none"/></svg></a>
+          </div>
+        </div>
+        <nav aria-label="Links do rodapé">
+          <h3>Navegação</h3>
+          <div class="footer-links">
+            <a href="#sobre">Sobre</a>
+            <a href="#ebooks">E-books</a>
+            <a href="#pacotes">Pacotes</a>
+            <a href="#em-breve">Em breve</a>
+            <a href="#aulas">Aulas e vídeos</a>
+            <a href="#parcerias">Parcerias</a>
+          </div>
+        </nav>
+        <nav aria-label="Canais oficiais">
+          <h3>Canais oficiais</h3>
+          <div class="footer-links">
+            <a href="https://www.instagram.com/datalumedecision/" target="_blank" rel="noopener">Instagram</a>          <a href="https://youtube.com/@datalumedecision" target="_blank" rel="noopener">YouTube</a>
+            <a href="mailto:datalumedecision@outlook.com">datalumedecision@outlook.com</a>
+          </div>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Datalume Decision. Todos os direitos reservados.</span>
+        <span>Transformamos dados em decisões.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function(){
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      /* Reveal on scroll */
+      var items = document.querySelectorAll('.reveal');
+      if (reduce || !('IntersectionObserver' in window)) {
+        items.forEach(function(el){ el.classList.add('in'); });
+      } else {
+        var io = new IntersectionObserver(function(entries){
+          entries.forEach(function(e){
+            if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+          });
+        }, { threshold: .12, rootMargin: '0px 0px -6% 0px' });
+        items.forEach(function(el){ io.observe(el); });
+      }
+
+      /* Contadores dos painéis (progressivo: sem JS, o valor final já está no HTML) */
+      var counters = document.querySelectorAll('.count[data-count]');
+      if (!reduce && 'IntersectionObserver' in window && counters.length) {
+        var cio = new IntersectionObserver(function(entries){
+          entries.forEach(function(e){
+            if (!e.isIntersecting) return;
+            var el = e.target; cio.unobserve(el);
+            var target = parseFloat(el.getAttribute('data-count'));
+            var suffix = el.getAttribute('data-suffix') || '';
+            var t0 = null, dur = 1500;
+            function fmt(v){ return Math.round(v).toLocaleString('pt-BR') + suffix; }
+            function tick(ts){
+              if (!t0) t0 = ts;
+              var p = Math.min(1, (ts - t0) / dur);
+              var ease = 1 - Math.pow(1 - p, 3);
+              el.textContent = fmt(target * ease);
+              if (p < 1) requestAnimationFrame(tick);
+            }
+            requestAnimationFrame(tick);
+          });
+        }, { threshold: .4 });
+        counters.forEach(function(el){ cio.observe(el); });
+      }
+
+      /* Rede de partículas luminosas (leve) */
+      if (reduce) return;
+      var canvas = document.getElementById('net');
+      if (!canvas) return;
+      var ctx = canvas.getContext('2d');
+      var W, H, pts = [], raf = null;
+      function size(){
+        W = canvas.width = window.innerWidth;
+        H = canvas.height = window.innerHeight;
+        var n = Math.min(84, Math.max(30, Math.floor(W * H / 20000)));
+        pts = [];
+        for (var i = 0; i < n; i++) {
+          pts.push({
+            x: Math.random() * W, y: Math.random() * H,
+            vx: (Math.random() - .5) * .28, vy: (Math.random() - .5) * .28,
+            r: Math.random() * 1.6 + .6
+          });
+        }
+      }
+      function step(){
+        ctx.clearRect(0, 0, W, H);
+        var i, j, p, q, dx, dy, d;
+        for (i = 0; i < pts.length; i++) {
+          p = pts[i];
+          p.x += p.vx; p.y += p.vy;
+          if (p.x < -10) p.x = W + 10; if (p.x > W + 10) p.x = -10;
+          if (p.y < -10) p.y = H + 10; if (p.y > H + 10) p.y = -10;
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.r, 0, 6.2832);
+          ctx.fillStyle = 'rgba(182,108,255,.55)';
+          ctx.fill();
+        }
+        for (i = 0; i < pts.length; i++) {
+          for (j = i + 1; j < pts.length; j++) {
+            p = pts[i]; q = pts[j];
+            dx = p.x - q.x; dy = p.y - q.y; d = dx * dx + dy * dy;
+            if (d < 16900) {
+              ctx.beginPath();
+              ctx.moveTo(p.x, p.y); ctx.lineTo(q.x, q.y);
+              ctx.strokeStyle = 'rgba(139,61,255,' + (0.14 * (1 - d / 16900)).toFixed(3) + ')';
+              ctx.lineWidth = 1;
+              ctx.stroke();
+            }
+          }
+        }
+        raf = requestAnimationFrame(step);
+      }
+      size(); step();
+      var rt;
+      window.addEventListener('resize', function(){
+        clearTimeout(rt);
+        rt = setTimeout(size, 180);
+      });
+      document.addEventListener('visibilitychange', function(){
+        if (document.hidden) { if (raf) cancelAnimationFrame(raf); raf = null; }
+        else if (!raf) { raf = requestAnimationFrame(step); }
+      });
+    })();
+  </script>
+</body>
+</html>
